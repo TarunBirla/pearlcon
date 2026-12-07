@@ -42,9 +42,8 @@
     <meta name="applicable-boost" content="business, procurement, industrial-supply" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
-        rel="stylesheet" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" /></noscript>
     <link rel="icon" type="image/jpeg" href="{{ asset('assets/img/logo.jpeg') }}">
 
     <style>
@@ -3242,7 +3241,7 @@
                             <!-- Slide 4 -->
                             <div class="hvs-slide" data-index="3">
                                 <div class="hvs-video-wrap">
-                                    <video class="hvs-video" muted loop playsinline poster="assets/img/">
+                                    <video class="hvs-video" muted loop playsinline preload="metadata">
                                         <source src="assets/pearlcon-delivery.mp4" type="video/mp4" />
                                     </video>
                                     <div class="hvs-play-btn" role="button" tabindex="0" aria-label="Play video 4">
@@ -5126,6 +5125,11 @@
             }
 
             /* ---- hero graphic mouse parallax ---- */
+            var heroVisible = true;
+            var heroEl = document.querySelector(".hero");
+            var startParallaxRaf = null;
+            var startCanvasDraw = null;
+
             var hg = document.getElementById("heroGraphic");
             if (
                 hg &&
@@ -5137,6 +5141,7 @@
                     curY = 0,
                     targetX = 0,
                     targetY = 0;
+                var parallaxRafId = null;
                 hg.addEventListener("mousemove", function (e) {
                     var r = hg.getBoundingClientRect();
                     targetX = (e.clientX - r.left) / r.width - 0.5;
@@ -5147,6 +5152,10 @@
                     targetY = 0;
                 });
                 function raf() {
+                    if (!heroVisible || document.hidden) {
+                        parallaxRafId = null;
+                        return;
+                    }
                     curX += (targetX - curX) * 0.08;
                     curY += (targetY - curY) * 0.08;
                     layers.forEach(function (l) {
@@ -5162,9 +5171,14 @@
                             curY * depth +
                             "px)";
                     });
-                    requestAnimationFrame(raf);
+                    parallaxRafId = requestAnimationFrame(raf);
                 }
-                raf();
+                startParallaxRaf = function () {
+                    if (!parallaxRafId && heroVisible && !document.hidden) {
+                        parallaxRafId = requestAnimationFrame(raf);
+                    }
+                };
+                startParallaxRaf();
             }
 
             /* ---- hero network canvas ---- */
@@ -5178,6 +5192,7 @@
                     hubs = [],
                     flows = [];
                 var DPR = Math.min(window.devicePixelRatio || 1, 2);
+                var canvasRafId = null;
 
                 function resize() {
                     W = hero.offsetWidth;
@@ -5227,6 +5242,10 @@
                 }
 
                 function draw() {
+                    if (!heroVisible || document.hidden) {
+                        canvasRafId = null;
+                        return;
+                    }
                     ctx.clearRect(0, 0, W, H);
                     ctx.lineWidth = 1;
                     for (var i = 0; i < nodes.length; i++) {
@@ -5301,15 +5320,41 @@
                         ctx.arc(x, y, 1.8, 0, Math.PI * 2);
                         ctx.fill();
                     });
-                    requestAnimationFrame(draw);
+                    canvasRafId = requestAnimationFrame(draw);
                 }
+
+                startCanvasDraw = function () {
+                    if (!canvasRafId && heroVisible && !document.hidden) {
+                        canvasRafId = requestAnimationFrame(draw);
+                    }
+                };
 
                 window.addEventListener("resize", resize, {
                     passive: true,
                 });
                 resize();
-                requestAnimationFrame(draw);
+                startCanvasDraw();
             }
+
+            if (heroEl && "IntersectionObserver" in window) {
+                var heroIo = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (en) {
+                        heroVisible = en.isIntersecting;
+                        if (heroVisible) {
+                            if (startParallaxRaf) startParallaxRaf();
+                            if (startCanvasDraw) startCanvasDraw();
+                        }
+                    });
+                }, { threshold: 0.01 });
+                heroIo.observe(heroEl);
+            }
+
+            document.addEventListener("visibilitychange", function () {
+                if (!document.hidden && heroVisible) {
+                    if (startParallaxRaf) startParallaxRaf();
+                    if (startCanvasDraw) startCanvasDraw();
+                }
+            });
         })();
     </script>
     @include('partials.chatbot')

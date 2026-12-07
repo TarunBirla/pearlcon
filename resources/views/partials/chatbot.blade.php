@@ -38,7 +38,7 @@
         <div class="chatbot-header">
             <div class="chatbot-avatar-wrap">
                 <div class="chatbot-avatar">
-                    <img src="{{ asset('assets/opt/img/logo-sm.jpeg') }}" alt="Pearlcon Logo" onerror="this.src='https://via.placeholder.com/40/0a1626/ffffff?text=P';" width="72" height="50">
+                    <img src="{{ asset('assets/opt/img/logo-sm.jpeg') }}" alt="Pearlcon Logo" onerror="this.style.display='none';" width="72" height="50">
                 </div>
                 <span class="avatar-status-dot"></span>
             </div>

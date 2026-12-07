@@ -31,7 +31,7 @@ class GeoIpResolver
 
         try {
             $url = "http://ip-api.com/json/{$ip}?fields=status,message,country,regionName,city,query";
-            $response = Http::timeout(3)->get($url);
+            $response = Http::timeout(1)->connectTimeout(1)->get($url);
 
             if ($response->successful() && $response->json('status') === 'success') {
                 $data = $response->json();

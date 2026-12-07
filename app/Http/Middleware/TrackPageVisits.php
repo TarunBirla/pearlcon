@@ -10,38 +10,68 @@ use Symfony\Component\HttpFoundation\Response;
 
 class TrackPageVisits
 {
+    /**
+     * Handle an incoming request without blocking the response.
+     */
     public function handle(Request $request, Closure $next): Response
     {
-        $response = $next($request);
+        return $next($request);
+    }
 
-        // Only track GET requests on non-admin routes
-        if ($request->isMethod('GET') && !$request->is('pearlcon-admin-secure*') && !$request->ajax()) {
-            $path = $request->path();
-            $pageName = $this->resolvePageName($path);
-
-            if ($pageName) {
-                $userAgent = $request->header('User-Agent');
-                $browser = $this->parseBrowser($userAgent);
-                $platform = $this->parsePlatform($userAgent);
-                $deviceType = $this->parseDeviceType($userAgent);
-                $ip = $request->ip();
-
-                $visit = PageVisit::create([
-                    'page_name' => $pageName,
-                    'url' => $request->fullUrl(),
-                    'ip_address' => $ip,
-                    'user_agent' => $userAgent,
-                    'browser' => $browser,
-                    'platform' => $platform,
-                    'device_type' => $deviceType,
-                ]);
-
-                // Async resolve IP location server-side
-                GeoIpResolver::resolve($ip);
-            }
+    /**
+     * Record visit & resolve GeoIP after the HTTP response has been sent to the browser.
+     */
+    public function terminate(Request $request, Response $response): void
+    {
+        if (!$request->isMethod('GET') || $request->is('pearlcon-admin-secure*') || $request->ajax()) {
+            return;
         }
 
-        return $response;
+        if ($response->getStatusCode() >= 400) {
+            return;
+        }
+
+        $userAgent = $request->header('User-Agent');
+        if ($this->isBot($userAgent)) {
+            return;
+        }
+
+        $path = $request->path();
+        $pageName = $this->resolvePageName($path);
+
+        if (!$pageName) {
+            return;
+        }
+
+        try {
+            $ip = $request->ip();
+
+            PageVisit::create([
+                'page_name' => $pageName,
+                'url' => $request->fullUrl(),
+                'ip_address' => $ip,
+                'user_agent' => $userAgent,
+                'browser' => $this->parseBrowser($userAgent),
+                'platform' => $this->parsePlatform($userAgent),
+                'device_type' => $this->parseDeviceType($userAgent),
+            ]);
+
+            GeoIpResolver::resolve($ip);
+        } catch (\Throwable $e) {
+            // Never impact user experience if analytics fails
+        }
+    }
+
+    private function isBot(?string $ua): bool
+    {
+        if (empty($ua)) {
+            return true;
+        }
+
+        return (bool) preg_match(
+            '/bot|crawl|spider|slurp|mediapartners|bingpreview|facebookexternalhit|linkedinbot|whatsapp|twitterbot|curl|wget|python|headless|lighthouse|gtmetrix|pingdom|uptimerobot/i',
+            $ua
+        );
     }
 
     private function resolvePageName(string $path): ?string
