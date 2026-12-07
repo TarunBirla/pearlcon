@@ -5,10 +5,10 @@
     <meta charset="UTF-8" />
     <meta name="csrf-token" content="{{ csrf_token() }}" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{{ $blog->title }} — Pearlcon Business Services</title>
-    <meta name="description"
-        content="{{ $blog->excerpt ?: \Illuminate\Support\Str::limit(strip_tags($blog->content), 155) }}" />
+    <title>{{ \Illuminate\Support\Str::limit($blog->title, 44) }} — Pearlcon</title>
+    <meta name="description" content="{{ \Illuminate\Support\Str::limit($blog->excerpt ?: strip_tags($blog->content), 140) }}" />
     <meta name="keywords" content="industrial sourcing, procurement services, oil and gas suppliers, MRO spare parts, UK procurement company, {{ $blog->category ?? 'industrial supply chain' }}" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://pearlcon.com/blogs/{{ $blog->slug }}" />
     <meta property="og:title" content="{{ $blog->title }} — Pearlcon Business Services" />
     <meta property="og:description"
@@ -176,7 +176,7 @@
             flex-wrap: wrap;
             margin-top: 40px;
         }
-        .article-cta h3 { color: var(--white); font-size: 22px; margin-bottom: 6px; }
+        .article-cta h2, .article-cta h3 { color: var(--white); font-size: 22px; margin-bottom: 6px; }
         .article-cta p { color: var(--text-on-dark); font-size: 15px; }
 
         .related-sec { margin-top: 64px; }
@@ -203,7 +203,7 @@
             display: block;
             margin-bottom: 6px;
         }
-        .related-card-body h4 { font-size: 16px; line-height: 1.35; }
+        .related-card-body h3, .related-card-body h4 { font-size: 16px; line-height: 1.35; }
 
         /* Footer */
         footer { background: var(--ink); color: #f7fbff; padding: 90px 0 30px; }
@@ -294,7 +294,8 @@
             <div class="article-wrap">
                 <article class="article-card">
                     @if($blog->image)
-                        <img src="{{ asset($blog->image) }}" alt="{{ $blog->title }}" class="article-featured-img">
+                        @php $blogDims = @getimagesize(public_path($blog->image)); @endphp
+                        <img src="{{ asset($blog->image) }}" alt="{{ $blog->title }}" class="article-featured-img" width="{{ $blogDims[0] ?? 880 }}" height="{{ $blogDims[1] ?? 460 }}">
                     @endif
 
                     <div class="article-content">
@@ -314,7 +315,7 @@
 
                 <div class="article-cta">
                     <div>
-                        <h3>Need Support With Industrial Sourcing or RFQs?</h3>
+                        <h2>Need Support With Industrial Sourcing or RFQs?</h2>
                         <p>Send us your part numbers, drawings, or equipment specifications for fast OEM sourcing.</p>
                     </div>
                     <div style="display: flex; gap: 12px; flex-wrap: wrap;">
@@ -330,10 +331,10 @@
                     <div class="related-grid">
                         @foreach($relatedBlogs as $rel)
                             <a href="{{ route('blogs.show', $rel->slug) }}" class="related-card">
-                                <img src="{{ $rel->image ? asset($rel->image) : asset('assets/img/logo.jpeg') }}" alt="{{ $rel->title }}">
+                                <img src="{{ $rel->image ? asset($rel->image) : asset('assets/opt/img/logo-sm.jpeg') }}" alt="{{ $rel->title }}" width="400" height="150" loading="lazy">
                                 <div class="related-card-body">
                                     <small>{{ $rel->publish_date ? $rel->publish_date->format('M d, Y') : $rel->created_at->format('M d, Y') }}</small>
-                                    <h4>{{ $rel->title }}</h4>
+                                    <h3>{{ $rel->title }}</h3>
                                 </div>
                             </a>
                         @endforeach

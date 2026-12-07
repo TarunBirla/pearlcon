@@ -5,11 +5,11 @@
     <meta charset="UTF-8" />
     <meta name="csrf-token" content="{{ csrf_token() }}" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>How We Work — From RFQ to Delivery | Pearlcon Business Services</title>
-    <meta name="description"
-        content="From RFQ to Delivery — One Process, Full Visibility. Learn how Pearlcon manages industrial sourcing, quotation, purchase order consolidation, quality control, shipping, and on-time delivery." />
+    <title>How We Work — RFQ to Delivery | Pearlcon</title>
+    <meta name="description" content="From RFQ to delivery: how Pearlcon manages OEM sourcing, PO consolidation, quality control, shipping and on-time delivery." />
     <!-- ================= SEO META KEYWORDS (250 MASTER KEYWORDS) ================= -->
     <meta name="keywords" content="industrial sourcing, procurement services, oil and gas suppliers, petrochemical equipment, MRO spare parts, UK procurement company, global supply chain, industrial equipment supplier, manufacturing sourcing company, procurement of equipment, global procurement company, global procurement services, industrial procurement, industrial purchasing, industrial supply chain solutions, international procurement company, equipment procurement services, industrial equipment procurement, industrial sourcing company, procurement sourcing, manufacturing procurement, procurement solutions, sourcing manufacturers, strategic procurement solutions, engineering materials supplier, engineered equipment sourcing, epc equipment suppliers, industrial project sourcing, project equipment suppliers, project material supply, engineering procurement, engineering procurement services, project procurement services, technical procurement, technical procurement services, epc procurement services, epc supply chain services, procurement support for epc contractors, project materials procurement, project procurement company, industrial rfq sourcing, expediting procurement, supplier identification, supplier identification services, vendor sourcing services, procurement and expediting services, procurement expediting services, global sourcing companies, global procurement and sourcing, global supplier sourcing, global sourcing and procurement, global sourcing procurement, global sourcing specialist, procurement outsourcing, purchasing outsourcing, industrial maintenance supplies, industrial mro products, industrial mro suppliers, mro and industrial supply, mro distribution companies, mro industrial supplies, mro procurement, mro products, mro purchasing, mro sourcing, mro supplier uk, mro suppliers uk, mro supply, mro supply companies, supply mro, industrial maintenance spare parts, industrial mro supplier, mro spare parts supplier, oilfield mro supplies, mro procurement services, components supplier, industrial components supplier, industrial parts distributor, industrial spare, industrial spare parts, machinery spare parts, machinery spares, spare parts machinery, spare parts suppliers, industrial parts sourcing, industrial spare products, critical spare parts procurement, industrial spare parts sourcing, mechanical spare parts supplier, replacement industrial parts, genuine industrial spare parts, non oem spare parts, oem industrial spare parts, oem spare parts supplier, manufacturer spare parts, hard to source industrial parts, obsolete industrial spare parts, air compressor spare parts, air compressor spares, compressor spare parts, compressor spares, spare compressor, valve spare parts supplier, bearing and seal suppliers, instrumentation spare parts, electrical equipment spare parts, oilfield procurement services, oil &amp; gas procurement, oil and gas procurement, oil and gas procurement companies, oil and gas procurement services, oil and gas supply chain and procurement, equipment sourcing for oil and gas, oil and gas equipment procurement, procurement services for oil and gas, equipment in oil and gas industry, oil &amp; gas equipment, oil and gas equipment, oil and gas process equipment, oil and gas production equipment, oil and gas tools and equipment, oilfield equipment suppliers, oilfield supplies, process equipment in oil and gas, production equipment oil and gas, oil &amp; gas process equipment, supply oilfield, wellhead equipment suppliers, obsolete oilfield equipment sourcing, oil and gas instrumentation suppliers, oil and gas spare parts supplier, oil production equipment suppliers, oilfield compressor suppliers, oilfield electrical equipment suppliers, oilfield hoses and fittings, oilfield pumps suppliers, oilfield valves and fittings suppliers, upstream oil and gas suppliers, wellhead spare parts, oil field equipment manufacturers, mining procurement, mining procurement services, drill pipe suppliers, drilling equipment suppliers, drilling supplies, drilling tools suppliers, mud pump suppliers, oil rig suppliers, downhole tools suppliers, artificial lift equipment suppliers, casing and tubing suppliers oil and gas, drill bits suppliers oil and gas, oilfield drilling consumables, well completion equipment suppliers" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://pearlcon.com/process" />
     <meta property="og:title" content="How We Work — From RFQ to Delivery | Pearlcon Business Services" />
     <meta property="og:description"
@@ -256,7 +256,7 @@
             color: var(--amber-2);
             margin-bottom: 8px;
         }
-        .kpi-card h4 {
+        .kpi-card h3, .kpi-card h4 {
             color: var(--white);
             font-size: 16px;
             margin-bottom: 8px;
@@ -542,22 +542,22 @@
             <div class="kpi-grid">
                 <div class="kpi-card">
                     <strong>1 PO</strong>
-                    <h4>Single Commercial Interface</h4>
+                    <h3>Single Commercial Interface</h3>
                     <p>One purchase order and one consolidated invoice, regardless of how many OEMs are involved.</p>
                 </div>
                 <div class="kpi-card">
                     <strong>5,000+</strong>
-                    <h4>Global Supplier Network</h4>
+                    <h3>Global Supplier Network</h3>
                     <p>Vetted manufacturers and authorised channels across UK, Europe, USA, China, Japan &amp; Asia.</p>
                 </div>
                 <div class="kpi-card">
                     <strong>OTIF</strong>
-                    <h4>Continuous KPI Tracking</h4>
+                    <h3>Continuous KPI Tracking</h3>
                     <p>Regular structured progress reports measuring On-Time, In-Full delivery compliance.</p>
                 </div>
                 <div class="kpi-card">
                     <strong>ISO 9001</strong>
-                    <h4>Quality &amp; Documentation</h4>
+                    <h3>Quality &amp; Documentation</h3>
                     <p>Factory inspections, material certificates, and export paperwork verified before dispatch.</p>
                 </div>
             </div>

@@ -5,17 +5,14 @@
     <meta charset="UTF-8" />
     <meta name="csrf-token" content="{{ csrf_token() }}" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-        Pearlcon Business Services — Global Industrial Sourcing &amp;
-        Procurement
-    </title>
-    <meta name="description"
-        content="Pearlcon Business Services Ltd — UK-based sourcing, procurement and consultancy partner for oil &amp; gas, petrochemical and industrial plants worldwide." />
+    <title>Industrial Products &amp; Spare Parts — Pearlcon</title>
+    <meta name="description" content="Explore valves, pumps, seals, heat exchangers, HVAC, instrumentation and electrical spare parts supplied globally by Pearlcon." />
     <!-- ================= SEO META KEYWORDS (250 MASTER KEYWORDS) ================= -->
     <meta name="keywords" content="industrial sourcing, procurement services, oil and gas suppliers, petrochemical equipment, MRO spare parts, UK procurement company, global supply chain, industrial equipment supplier, manufacturing sourcing company, procurement of equipment, global procurement company, global procurement services, industrial procurement, industrial purchasing, industrial supply chain solutions, international procurement company, equipment procurement services, industrial equipment procurement, industrial sourcing company, procurement sourcing, manufacturing procurement, procurement solutions, sourcing manufacturers, strategic procurement solutions, engineering materials supplier, engineered equipment sourcing, epc equipment suppliers, industrial project sourcing, project equipment suppliers, project material supply, engineering procurement, engineering procurement services, project procurement services, technical procurement, technical procurement services, epc procurement services, epc supply chain services, procurement support for epc contractors, project materials procurement, project procurement company, industrial rfq sourcing, expediting procurement, supplier identification, supplier identification services, vendor sourcing services, procurement and expediting services, procurement expediting services, global sourcing companies, global procurement and sourcing, global supplier sourcing, global sourcing and procurement, global sourcing procurement, global sourcing specialist, procurement outsourcing, purchasing outsourcing, industrial maintenance supplies, industrial mro products, industrial mro suppliers, mro and industrial supply, mro distribution companies, mro industrial supplies, mro procurement, mro products, mro purchasing, mro sourcing, mro supplier uk, mro suppliers uk, mro supply, mro supply companies, supply mro, industrial maintenance spare parts, industrial mro supplier, mro spare parts supplier, oilfield mro supplies, mro procurement services, components supplier, industrial components supplier, industrial parts distributor, industrial spare, industrial spare parts, machinery spare parts, machinery spares, spare parts machinery, spare parts suppliers, industrial parts sourcing, industrial spare products, critical spare parts procurement, industrial spare parts sourcing, mechanical spare parts supplier, replacement industrial parts, genuine industrial spare parts, non oem spare parts, oem industrial spare parts, oem spare parts supplier, manufacturer spare parts, hard to source industrial parts, obsolete industrial spare parts, air compressor spare parts, air compressor spares, compressor spare parts, compressor spares, spare compressor, valve spare parts supplier, bearing and seal suppliers, instrumentation spare parts, electrical equipment spare parts, oilfield procurement services, oil &amp; gas procurement, oil and gas procurement, oil and gas procurement companies, oil and gas procurement services, oil and gas supply chain and procurement, equipment sourcing for oil and gas, oil and gas equipment procurement, procurement services for oil and gas, equipment in oil and gas industry, oil &amp; gas equipment, oil and gas equipment, oil and gas process equipment, oil and gas production equipment, oil and gas tools and equipment, oilfield equipment suppliers, oilfield supplies, process equipment in oil and gas, production equipment oil and gas, oil &amp; gas process equipment, supply oilfield, wellhead equipment suppliers, obsolete oilfield equipment sourcing, oil and gas instrumentation suppliers, oil and gas spare parts supplier, oil production equipment suppliers, oilfield compressor suppliers, oilfield electrical equipment suppliers, oilfield hoses and fittings, oilfield pumps suppliers, oilfield valves and fittings suppliers, upstream oil and gas suppliers, wellhead spare parts, oil field equipment manufacturers, mining procurement, mining procurement services, drill pipe suppliers, drilling equipment suppliers, drilling supplies, drilling tools suppliers, mud pump suppliers, oil rig suppliers, downhole tools suppliers, artificial lift equipment suppliers, casing and tubing suppliers oil and gas, drill bits suppliers oil and gas, oilfield drilling consumables, well completion equipment suppliers" />
 
-        <link rel="canonical" href="https://pearlcon.com/our-products" />
-<meta property="og:title" content="Our Products — Pearlcon Business Services" />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://pearlcon.com/our-products" />
+<meta property="og:title" content="Industrial Products &amp; Spare Parts — Pearlcon" />
 <meta property="og:url" content="https://pearlcon.com/our-products" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -3098,7 +3095,7 @@
             margin-bottom: 14px;
         }
 
-        .pi-panel h2 {
+        .pi-panel h1, .pi-panel h2 {
             font-size: 26px;
             font-weight: 600;
             margin-bottom: 16px;
@@ -3196,7 +3193,7 @@
             gap: 34px;
         }
 
-        .pi-prod-group h3,
+        .pi-prod-group h2, .pi-prod-group h3,
         .pi-prod-group h4 {
             font-size: 16.5px;
             font-weight: 600;
@@ -3513,6 +3510,156 @@
 
                 <!-- CONTENT -->
                 <div class="pi-content">
+                    <!-- PRODUCTS: All categories -->
+                    <div class="pi-panel active" id="prod-all">
+                        <div class="eyebrow">Product Catalogue</div>
+                        <h1>All product categories</h1>
+                        <p>
+                            A full breakdown of the product families we
+                            regularly source and supply. Get in touch for a
+                            specific part number, drawing or specification.
+                        </p>
+
+                        <div class="pi-prod-groups" style="margin-top: 30px">
+                            <div class="pi-prod-group" data-category="cat-heat-exchangers">
+                                <h2>Heat Exchangers Parts</h2>
+                                <div class="pi-item-grid">
+                                    <a href="#">Heat Exchanger, Air Cooled</a>
+                                    <a href="#">Heat Exchanger, Compact</a>
+                                    <a href="#">Heat Exchanger, Cryogenic</a>
+                                    <a href="#">Heat Exchanger, Shell &amp; Tube</a>
+                                    <a href="#">Heat Exchanger, Special Tubular</a>
+                                    <a href="#">Heat Exchanger Components</a>
+                                </div>
+                            </div>
+
+                            <div class="pi-prod-group" data-category="cat-hvac">
+                                <h2>HVAC Equipment</h2>
+                                <div class="pi-item-grid">
+                                    <a href="#">Air Conditioner Accessories</a>
+                                    <a href="#">Air Conditioning Unit</a>
+                                    <a href="#">Air Handling System</a>
+                                    <a href="#">Chiller, Water</a>
+                                    <a href="#">Coil, Heating and Cooling</a>
+                                    <a href="#">Condensing Unit</a>
+                                    <a href="#">Control System</a>
+                                    <a href="#">Cooler, Evaporative</a>
+                                    <a href="#">Dehumidifier</a>
+                                    <a href="#">Diffuser</a>
+                                    <a href="#">Heater, Air HVAC</a>
+                                    <a href="#">Heater, Feedwater HVAC</a>
+                                    <a href="#">Heater, Steam HVAC</a>
+                                    <a href="#">Heat Exchanger, HVAC</a>
+                                    <a href="#">Humidifier</a>
+                                </div>
+                            </div>
+
+                            <div class="pi-prod-group" data-category="cat-valves">
+                                <h2>Valves &amp; Valve Parts</h2>
+                                <div class="pi-item-grid">
+                                    <a href="#">Valve, Ball, Alloy</a>
+                                    <a href="#">Valve, Ball, Carbon Steel</a>
+                                    <a href="#">Valve, Ball, Other</a>
+                                    <a href="#">Valve, Bleed, Alloy</a>
+                                    <a href="#">Valve, Bleed, Carbon Steel</a>
+                                    <a href="#">Valve, Bleed, Other</a>
+                                    <a href="#">Valve, Butterfly, Alloy</a>
+                                    <a href="#">Valve, Butterfly, Carbon Steel</a>
+                                    <a href="#">Valve, Butterfly, Other</a>
+                                    <a href="#">Valve, Check, Alloy</a>
+                                    <a href="#">Valve, Check, Carbon Steel</a>
+                                    <a href="#">Valve, Check, Other</a>
+                                    <a href="#">Valve, Gate, Alloy</a>
+                                    <a href="#">Valve, Gate, Carbon Steel</a>
+                                    <a href="#">Valve, Gate, Other</a>
+                                    <a href="#">Valve, Globe, Alloy</a>
+                                    <a href="#">Valve, Globe, Carbon Steel</a>
+                                    <a href="#">Valve, Globe, Other</a>
+                                    <a href="#">Valve, Knife Gate, Alloy</a>
+                                    <a href="#">Valve, Knife Gate, Carbon Steel</a>
+                                    <a href="#">Valve, Knife Gate, Other</a>
+                                    <a href="#">Valve, Other, Carbon Steel</a>
+                                    <a href="#">Valve, Plug, Alloy</a>
+                                    <a href="#">Valve, Plug, Carbon Steel</a>
+                                    <a href="#">Valve, Plug, Other</a>
+                                    <a href="#">Valve Parts &amp; Accessories</a>
+                                </div>
+                            </div>
+
+                            <div class="pi-prod-group" data-category="cat-security">
+                                <h2>Security</h2>
+                                <div class="pi-item-grid">
+                                    <a href="#">CCTV Surveillance</a>
+                                    <a href="#">Access Control Equipment</a>
+                                    <a href="#">Digital Video Recorders</a>
+                                    <a href="#">Cameras and Controllers</a>
+                                    <a href="#">Building Management Systems</a>
+                                    <a href="#">Fire Alarm Systems</a>
+                                    <a href="#">Detectors</a>
+                                    <a href="#">Radio Communication Equipment</a>
+                                    <a href="#">Night Vision Equipment</a>
+                                    <a href="#">X-Ray Scanners</a>
+                                    <a href="#">Anti-Riot Equipment</a>
+                                    <a href="#">Tactical Security Equipment</a>
+                                    <a href="#">Metal Scanners</a>
+                                    <a href="#">Luggage Inspection Equipment</a>
+                                    <a href="#">Walk Through Metal Detectors</a>
+                                    <a href="#">Digital Wireless Monitoring
+                                        Equipment</a>
+                                    <a href="#">Security Barriers</a>
+                                </div>
+                            </div>
+
+                            <div class="pi-prod-group" data-category="cat-pumps">
+                                <h2>Pumps &amp; Seals</h2>
+                                <div class="pi-item-grid">
+                                    <a href="#">Pumps</a>
+                                    <a href="#">Seals</a>
+                                    <a href="#">Bearings</a>
+                                    <a href="#">Bushings</a>
+                                </div>
+                            </div>
+
+                            <div class="pi-prod-group" data-category="cat-instrumentation">
+                                <h2>Instrumentation &amp; Metering</h2>
+                                <div class="pi-item-grid">
+                                    <a href="#">Analyzers</a>
+                                    <a href="#">Gauges</a>
+                                    <a href="#">Meters</a>
+                                    <a href="#">Thermocouples</a>
+                                </div>
+                            </div>
+
+                            <div class="pi-prod-group" data-category="cat-piping">
+                                <h2>Piping, Flanges &amp; Fittings</h2>
+                                <div class="pi-item-grid">
+                                    <a href="#">Pipes</a>
+                                    <a href="#">Tubing</a>
+                                    <a href="#">Gaskets</a>
+                                    <a href="#">Fittings</a>
+                                </div>
+                            </div>
+
+                            <div class="pi-prod-group" data-category="cat-wellhead">
+                                <h2>Wellhead &amp; Fire Safety</h2>
+                                <div class="pi-item-grid">
+                                    <a href="#">Wellhead Control Panels</a>
+                                    <a href="#">Accessories</a>
+                                    <a href="#">Fire Fighting Items</a>
+                                </div>
+                            </div>
+
+                            <div class="pi-prod-group" data-category="cat-electrical">
+                                <h2>Electrical Equipment</h2>
+                                <div class="pi-item-grid">
+                                    <a href="#">Detectors</a>
+                                    <a href="#">Strainers</a>
+                                    <a href="#">Electrical Accessories</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
                     <!-- INDUSTRY: Oil, Gas & Petrochemicals -->
                     <div class="pi-panel" id="ind-oilgas">
                         <div class="eyebrow">
@@ -3530,7 +3677,7 @@
                                         industry worldwide. </p>
                                 </div>
                                 <div class="sourcing-image"> <img src="{{ asset('assets/category/OilGasPetro.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry"> </div>
+                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">
@@ -3599,7 +3746,7 @@
                                 </div>
                                 <div class="sourcing-image"> <img
                                         src="{{ asset('assets/category/Aerospace-Aviation.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry"> </div>
+                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">
@@ -3668,7 +3815,7 @@
                                     </p>
                                 </div>
                                 <div class="sourcing-image"> <img src="{{ asset('assets/category/chemicals.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry"> </div>
+                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">
@@ -3736,7 +3883,7 @@
                                     </p>
                                 </div>
                                 <div class="sourcing-image"> <img src="{{ asset('assets/category/security.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry"> </div>
+                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">
@@ -3802,7 +3949,7 @@
                                     </p>
                                 </div>
                                 <div class="sourcing-image"> <img src="{{ asset('assets/category/cement.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry"> </div>
+                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">
@@ -3866,7 +4013,7 @@
                                 </div>
                                 <div class="sourcing-image"> <img
                                         src="{{ asset('assets/category/miningand-drilling.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry"> </div>
+                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">
@@ -3928,7 +4075,7 @@
                                     </p>
                                 </div>
                                 <div class="sourcing-image"> <img src="{{ asset('assets/category/irrigation.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry"> </div>
+                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">
@@ -3992,7 +4139,7 @@
                                     </p>
                                 </div>
                                 <div class="sourcing-image"> <img src="{{ asset('assets/category/handshake.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry"> </div>
+                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">
@@ -4055,7 +4202,7 @@
                                     </p>
                                 </div>
                                 <div class="sourcing-image"> <img src="{{ asset('assets/category/medical.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry"> </div>
+                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">
@@ -4100,155 +4247,7 @@
                         </div>
                     </div>
 
-                    <!-- PRODUCTS: All categories -->
-                    <div class="pi-panel active" id="prod-all">
-                        <div class="eyebrow">Product Catalogue</div>
-                        <h2>All product categories</h2>
-                        <p>
-                            A full breakdown of the product families we
-                            regularly source and supply. Get in touch for a
-                            specific part number, drawing or specification.
-                        </p>
-
-                        <div class="pi-prod-groups" style="margin-top: 30px">
-                            <div class="pi-prod-group" data-category="cat-heat-exchangers">
-                                <h3>Heat Exchangers Parts</h3>
-                                <div class="pi-item-grid">
-                                    <a href="#">Heat Exchanger, Air Cooled</a>
-                                    <a href="#">Heat Exchanger, Compact</a>
-                                    <a href="#">Heat Exchanger, Cryogenic</a>
-                                    <a href="#">Heat Exchanger, Shell &amp; Tube</a>
-                                    <a href="#">Heat Exchanger, Special Tubular</a>
-                                    <a href="#">Heat Exchanger Components</a>
-                                </div>
-                            </div>
-
-                            <div class="pi-prod-group" data-category="cat-hvac">
-                                <h3>HVAC Equipment</h3>
-                                <div class="pi-item-grid">
-                                    <a href="#">Air Conditioner Accessories</a>
-                                    <a href="#">Air Conditioning Unit</a>
-                                    <a href="#">Air Handling System</a>
-                                    <a href="#">Chiller, Water</a>
-                                    <a href="#">Coil, Heating and Cooling</a>
-                                    <a href="#">Condensing Unit</a>
-                                    <a href="#">Control System</a>
-                                    <a href="#">Cooler, Evaporative</a>
-                                    <a href="#">Dehumidifier</a>
-                                    <a href="#">Diffuser</a>
-                                    <a href="#">Heater, Air HVAC</a>
-                                    <a href="#">Heater, Feedwater HVAC</a>
-                                    <a href="#">Heater, Steam HVAC</a>
-                                    <a href="#">Heat Exchanger, HVAC</a>
-                                    <a href="#">Humidifier</a>
-                                </div>
-                            </div>
-
-                            <div class="pi-prod-group" data-category="cat-valves">
-                                <h3>Valves &amp; Valve Parts</h3>
-                                <div class="pi-item-grid">
-                                    <a href="#">Valve, Ball, Alloy</a>
-                                    <a href="#">Valve, Ball, Carbon Steel</a>
-                                    <a href="#">Valve, Ball, Other</a>
-                                    <a href="#">Valve, Bleed, Alloy</a>
-                                    <a href="#">Valve, Bleed, Carbon Steel</a>
-                                    <a href="#">Valve, Bleed, Other</a>
-                                    <a href="#">Valve, Butterfly, Alloy</a>
-                                    <a href="#">Valve, Butterfly, Carbon Steel</a>
-                                    <a href="#">Valve, Butterfly, Other</a>
-                                    <a href="#">Valve, Check, Alloy</a>
-                                    <a href="#">Valve, Check, Carbon Steel</a>
-                                    <a href="#">Valve, Check, Other</a>
-                                    <a href="#">Valve, Gate, Alloy</a>
-                                    <a href="#">Valve, Gate, Carbon Steel</a>
-                                    <a href="#">Valve, Gate, Other</a>
-                                    <a href="#">Valve, Globe, Alloy</a>
-                                    <a href="#">Valve, Globe, Carbon Steel</a>
-                                    <a href="#">Valve, Globe, Other</a>
-                                    <a href="#">Valve, Knife Gate, Alloy</a>
-                                    <a href="#">Valve, Knife Gate, Carbon Steel</a>
-                                    <a href="#">Valve, Knife Gate, Other</a>
-                                    <a href="#">Valve, Other, Carbon Steel</a>
-                                    <a href="#">Valve, Plug, Alloy</a>
-                                    <a href="#">Valve, Plug, Carbon Steel</a>
-                                    <a href="#">Valve, Plug, Other</a>
-                                    <a href="#">Valve Parts &amp; Accessories</a>
-                                </div>
-                            </div>
-
-                            <div class="pi-prod-group" data-category="cat-security">
-                                <h3>Security</h3>
-                                <div class="pi-item-grid">
-                                    <a href="#">CCTV Surveillance</a>
-                                    <a href="#">Access Control Equipment</a>
-                                    <a href="#">Digital Video Recorders</a>
-                                    <a href="#">Cameras and Controllers</a>
-                                    <a href="#">Building Management Systems</a>
-                                    <a href="#">Fire Alarm Systems</a>
-                                    <a href="#">Detectors</a>
-                                    <a href="#">Radio Communication Equipment</a>
-                                    <a href="#">Night Vision Equipment</a>
-                                    <a href="#">X-Ray Scanners</a>
-                                    <a href="#">Anti-Riot Equipment</a>
-                                    <a href="#">Tactical Security Equipment</a>
-                                    <a href="#">Metal Scanners</a>
-                                    <a href="#">Luggage Inspection Equipment</a>
-                                    <a href="#">Walk Through Metal Detectors</a>
-                                    <a href="#">Digital Wireless Monitoring
-                                        Equipment</a>
-                                    <a href="#">Security Barriers</a>
-                                </div>
-                            </div>
-
-                            <div class="pi-prod-group" data-category="cat-pumps">
-                                <h3>Pumps &amp; Seals</h3>
-                                <div class="pi-item-grid">
-                                    <a href="#">Pumps</a>
-                                    <a href="#">Seals</a>
-                                    <a href="#">Bearings</a>
-                                    <a href="#">Bushings</a>
-                                </div>
-                            </div>
-
-                            <div class="pi-prod-group" data-category="cat-instrumentation">
-                                <h3>Instrumentation &amp; Metering</h3>
-                                <div class="pi-item-grid">
-                                    <a href="#">Analyzers</a>
-                                    <a href="#">Gauges</a>
-                                    <a href="#">Meters</a>
-                                    <a href="#">Thermocouples</a>
-                                </div>
-                            </div>
-
-                            <div class="pi-prod-group" data-category="cat-piping">
-                                <h3>Piping, Flanges &amp; Fittings</h3>
-                                <div class="pi-item-grid">
-                                    <a href="#">Pipes</a>
-                                    <a href="#">Tubing</a>
-                                    <a href="#">Gaskets</a>
-                                    <a href="#">Fittings</a>
-                                </div>
-                            </div>
-
-                            <div class="pi-prod-group" data-category="cat-wellhead">
-                                <h3>Wellhead &amp; Fire Safety</h3>
-                                <div class="pi-item-grid">
-                                    <a href="#">Wellhead Control Panels</a>
-                                    <a href="#">Accessories</a>
-                                    <a href="#">Fire Fighting Items</a>
-                                </div>
-                            </div>
-
-                            <div class="pi-prod-group" data-category="cat-electrical">
-                                <h3>Electrical Equipment</h3>
-                                <div class="pi-item-grid">
-                                    <a href="#">Detectors</a>
-                                    <a href="#">Strainers</a>
-                                    <a href="#">Electrical Accessories</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                    
                 </div>
             </div>
         </div>

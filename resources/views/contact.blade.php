@@ -5,16 +5,13 @@
     <meta charset="UTF-8" />
     <meta name="csrf-token" content="{{ csrf_token() }}" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-        Pearlcon Business Services — Global Industrial Sourcing &amp;
-        Procurement
-    </title>
-    <meta name="description"
-        content="Pearlcon Business Services Ltd — UK-based sourcing, procurement and consultancy partner for oil &amp; gas, petrochemical and industrial plants worldwide." />
+    <title>Contact Us — Pearlcon Business Services</title>
+    <meta name="description" content="Contact Pearlcon Business Services in the UK or Saudi Arabia for industrial sourcing, OEM spare parts and RFQ enquiries." />
     <!-- ================= SEO META KEYWORDS (250 MASTER KEYWORDS) ================= -->
     <meta name="keywords" content="industrial sourcing, procurement services, oil and gas suppliers, petrochemical equipment, MRO spare parts, UK procurement company, global supply chain, industrial equipment supplier, manufacturing sourcing company, procurement of equipment, global procurement company, global procurement services, industrial procurement, industrial purchasing, industrial supply chain solutions, international procurement company, equipment procurement services, industrial equipment procurement, industrial sourcing company, procurement sourcing, manufacturing procurement, procurement solutions, sourcing manufacturers, strategic procurement solutions, engineering materials supplier, engineered equipment sourcing, epc equipment suppliers, industrial project sourcing, project equipment suppliers, project material supply, engineering procurement, engineering procurement services, project procurement services, technical procurement, technical procurement services, epc procurement services, epc supply chain services, procurement support for epc contractors, project materials procurement, project procurement company, industrial rfq sourcing, expediting procurement, supplier identification, supplier identification services, vendor sourcing services, procurement and expediting services, procurement expediting services, global sourcing companies, global procurement and sourcing, global supplier sourcing, global sourcing and procurement, global sourcing procurement, global sourcing specialist, procurement outsourcing, purchasing outsourcing, industrial maintenance supplies, industrial mro products, industrial mro suppliers, mro and industrial supply, mro distribution companies, mro industrial supplies, mro procurement, mro products, mro purchasing, mro sourcing, mro supplier uk, mro suppliers uk, mro supply, mro supply companies, supply mro, industrial maintenance spare parts, industrial mro supplier, mro spare parts supplier, oilfield mro supplies, mro procurement services, components supplier, industrial components supplier, industrial parts distributor, industrial spare, industrial spare parts, machinery spare parts, machinery spares, spare parts machinery, spare parts suppliers, industrial parts sourcing, industrial spare products, critical spare parts procurement, industrial spare parts sourcing, mechanical spare parts supplier, replacement industrial parts, genuine industrial spare parts, non oem spare parts, oem industrial spare parts, oem spare parts supplier, manufacturer spare parts, hard to source industrial parts, obsolete industrial spare parts, air compressor spare parts, air compressor spares, compressor spare parts, compressor spares, spare compressor, valve spare parts supplier, bearing and seal suppliers, instrumentation spare parts, electrical equipment spare parts, oilfield procurement services, oil &amp; gas procurement, oil and gas procurement, oil and gas procurement companies, oil and gas procurement services, oil and gas supply chain and procurement, equipment sourcing for oil and gas, oil and gas equipment procurement, procurement services for oil and gas, equipment in oil and gas industry, oil &amp; gas equipment, oil and gas equipment, oil and gas process equipment, oil and gas production equipment, oil and gas tools and equipment, oilfield equipment suppliers, oilfield supplies, process equipment in oil and gas, production equipment oil and gas, oil &amp; gas process equipment, supply oilfield, wellhead equipment suppliers, obsolete oilfield equipment sourcing, oil and gas instrumentation suppliers, oil and gas spare parts supplier, oil production equipment suppliers, oilfield compressor suppliers, oilfield electrical equipment suppliers, oilfield hoses and fittings, oilfield pumps suppliers, oilfield valves and fittings suppliers, upstream oil and gas suppliers, wellhead spare parts, oil field equipment manufacturers, mining procurement, mining procurement services, drill pipe suppliers, drilling equipment suppliers, drilling supplies, drilling tools suppliers, mud pump suppliers, oil rig suppliers, downhole tools suppliers, artificial lift equipment suppliers, casing and tubing suppliers oil and gas, drill bits suppliers oil and gas, oilfield drilling consumables, well completion equipment suppliers" />
 
-        <link rel="canonical" href="https://pearlcon.com/contact" />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://pearlcon.com/contact" />
 <meta property="og:title" content="Contact Us — Pearlcon Business Services" />
 <meta property="og:url" content="https://pearlcon.com/contact" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -3058,7 +3055,7 @@
             height: 22px;
         }
 
-        .contact-card-body h4 {
+        .contact-card-body h2, .contact-card-body h4 {
             font-size: 16px;
             font-weight: 600;
             margin-bottom: 4px;
@@ -3096,7 +3093,7 @@
             margin-bottom: 24px;
         }
 
-        .contact-form-header h3 {
+        .contact-form-header h2, .contact-form-header h3 {
             font-size: 22px;
             font-weight: 700;
             color: var(--text);
@@ -3170,7 +3167,7 @@
                         </svg>
                     </div>
                     <div class="contact-card-body">
-                        <h4>Email Us</h4>
+                        <h2>Email Us</h2>
                         <p>For Enquires and Support:</p>
                         <a href="mailto:sales@pearlcon.com">sales@pearlcon.com</a>
                     </div>
@@ -3183,7 +3180,7 @@
                         </svg>
                     </div>
                     <div class="contact-card-body">
-                        <h4>Call Us</h4>
+                        <h2>Call Us</h2>
                         <p>Contact for UK : <a href="tel:+441234440530">+44 1234 440530</a></p>
                     </div>
                 </div>
@@ -3196,7 +3193,7 @@
                         </svg>
                     </div>
                     <div class="contact-card-body">
-                        <h4>Head Office</h4>
+                        <h2>Head Office</h2>
                         <p style="margin-bottom: 10px;">38f, Chigwell Ln, Debden, Loughton IG10 3NY, United Kingdom</p>
                         <a href="https://maps.google.com/?q=Suite+211+Sterling+House,+Langston+Road,+Loughton+IG10+3TS,+United+Kingdom" target="_blank" rel="noopener" class="btn btn-primary btn-sm" style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; font-size: 13px; text-decoration: none;">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -3218,7 +3215,7 @@
                         </svg>
                     </div>
                     <div class="contact-card-body">
-                        <h4>Saudi Arabia Head Office</h4>
+                        <h2>Saudi Arabia Head Office</h2>
                         <p style="margin-bottom: 10px;">
                             Office 5, Bld 2996 Najd Street, Al Tubayshi, Dammam, 32233, Saudi Arabia
                         </p>
@@ -3248,7 +3245,7 @@
                         </svg>
                     </div>
                     <div class="contact-card-body">
-                        <h4>Working Hours</h4>
+                        <h2>Working Hours</h2>
                         <p>Monday - Friday<br>9:00 AM - 5:00 PM (GMT)</p>
                     </div>
                 </div>
@@ -3256,7 +3253,7 @@
 
             <div class="contact-form-card">
                 <div class="contact-form-header">
-                    <h3>Send Us a Message</h3>
+                    <h2>Send Us a Message</h2>
                     <p>Fill out the form below and our team will get back to you promptly.</p>
                 </div>
 

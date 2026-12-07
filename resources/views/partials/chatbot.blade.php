@@ -38,12 +38,12 @@
         <div class="chatbot-header">
             <div class="chatbot-avatar-wrap">
                 <div class="chatbot-avatar">
-                    <img src="{{ asset('assets/img/logo.jpeg') }}" alt="Pearlcon Logo" onerror="this.src='https://via.placeholder.com/40/0a1626/ffffff?text=P';">
+                    <img src="{{ asset('assets/opt/img/logo-sm.jpeg') }}" alt="Pearlcon Logo" onerror="this.src='https://via.placeholder.com/40/0a1626/ffffff?text=P';" width="72" height="50">
                 </div>
                 <span class="avatar-status-dot"></span>
             </div>
             <div class="chatbot-title-wrap">
-                <h3>Pearlcon Virtual Assistant</h3>
+                <div class="chatbot-heading">Pearlcon Virtual Assistant</div>
                 <p><span class="status-indicator"></span> Online &bull; Instant Reply</p>
             </div>
             <div class="chatbot-actions">

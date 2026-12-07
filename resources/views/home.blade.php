@@ -5,12 +5,8 @@
     <meta charset="UTF-8" />
     <meta name="csrf-token" content="{{ csrf_token() }}" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-        Pearlcon Business Services — Global Industrial Sourcing &amp;
-        Procurement
-    </title>
-    <meta name="description"
-        content="Pearlcon Business Services Ltd — UK-based sourcing, procurement and consultancy partner for oil &amp; gas, petrochemical and industrial plants worldwide." />
+    <title>Pearlcon — Global Industrial Sourcing &amp; Procurement</title>
+    <meta name="description" content="UK-based industrial sourcing, MRO spare parts &amp; procurement partner for oil, gas, petrochemical and process plants worldwide." />
     <!-- ================= SEO META TAGS ================= -->
     <meta name="keywords" content="industrial sourcing, procurement services, oil and gas suppliers, petrochemical equipment, MRO spare parts, UK procurement company, global supply chain, industrial equipment supplier, manufacturing sourcing company, procurement of equipment, global procurement company, global procurement services, industrial procurement, industrial purchasing, industrial supply chain solutions, international procurement company, equipment procurement services, industrial equipment procurement, industrial sourcing company, procurement sourcing, manufacturing procurement, procurement solutions, sourcing manufacturers, strategic procurement solutions, engineering materials supplier, engineered equipment sourcing, epc equipment suppliers, industrial project sourcing, project equipment suppliers, project material supply, engineering procurement, engineering procurement services, project procurement services, technical procurement, technical procurement services, epc procurement services, epc supply chain services, procurement support for epc contractors, project materials procurement, project procurement company, industrial rfq sourcing, expediting procurement, supplier identification, supplier identification services, vendor sourcing services, procurement and expediting services, procurement expediting services, global sourcing companies, global procurement and sourcing, global supplier sourcing, global sourcing and procurement, global sourcing procurement, global sourcing specialist, procurement outsourcing, purchasing outsourcing, industrial maintenance supplies, industrial mro products, industrial mro suppliers, mro and industrial supply, mro distribution companies, mro industrial supplies, mro procurement, mro products, mro purchasing, mro sourcing, mro supplier uk, mro suppliers uk, mro supply, mro supply companies, supply mro, industrial maintenance spare parts, industrial mro supplier, mro spare parts supplier, oilfield mro supplies, mro procurement services, components supplier, industrial components supplier, industrial parts distributor, industrial spare, industrial spare parts, machinery spare parts, machinery spares, spare parts machinery, spare parts suppliers, industrial parts sourcing, industrial spare products, critical spare parts procurement, industrial spare parts sourcing, mechanical spare parts supplier, replacement industrial parts, genuine industrial spare parts, non oem spare parts, oem industrial spare parts, oem spare parts supplier, manufacturer spare parts, hard to source industrial parts, obsolete industrial spare parts, air compressor spare parts, air compressor spares, compressor spare parts, compressor spares, spare compressor, valve spare parts supplier, bearing and seal suppliers, instrumentation spare parts, electrical equipment spare parts, oilfield procurement services, oil &amp; gas procurement, oil and gas procurement, oil and gas procurement companies, oil and gas procurement services, oil and gas supply chain and procurement, equipment sourcing for oil and gas, oil and gas equipment procurement, procurement services for oil and gas, equipment in oil and gas industry, oil &amp; gas equipment, oil and gas equipment, oil and gas process equipment, oil and gas production equipment, oil and gas tools and equipment, oilfield equipment suppliers, oilfield supplies, process equipment in oil and gas, production equipment oil and gas, oil &amp; gas process equipment, supply oilfield, wellhead equipment suppliers, obsolete oilfield equipment sourcing, oil and gas instrumentation suppliers, oil and gas spare parts supplier, oil production equipment suppliers, oilfield compressor suppliers, oilfield electrical equipment suppliers, oilfield hoses and fittings, oilfield pumps suppliers, oilfield valves and fittings suppliers, upstream oil and gas suppliers, wellhead spare parts, oil field equipment manufacturers, mining procurement, mining procurement services, drill pipe suppliers, drilling equipment suppliers, drilling supplies, drilling tools suppliers, mud pump suppliers, oil rig suppliers, downhole tools suppliers, artificial lift equipment suppliers, casing and tubing suppliers oil and gas, drill bits suppliers oil and gas, oilfield drilling consumables, well completion equipment suppliers" />
     <meta name="author" content="Pearlcon Business Services Ltd" />
@@ -26,9 +22,8 @@
     <!-- ================= OPEN GRAPH (Facebook/LinkedIn) ================= -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Pearlcon Business Services" />
-    <meta property="og:title" content="Pearlcon Business Services — Global Industrial Sourcing & Procurement" />
-    <meta property="og:description"
-        content="UK-based sourcing, procurement and consultancy partner for oil & gas, petrochemical and industrial plants worldwide." />
+    <meta property="og:title" content="Pearlcon — Global Industrial Sourcing &amp; Procurement" />
+    <meta property="og:description" content="UK-based industrial sourcing, MRO spare parts &amp; procurement partner for oil, gas, petrochemical and process plants worldwide." />
     <meta property="og:url" content="https://pearlcon.com/" />
     <meta property="og:image" content="https://pearlcon.com/assets/img/logo.jpeg" />
     <meta property="og:image:width" content="1200" />
@@ -37,9 +32,8 @@
 
     <!-- ================= TWITTER CARD ================= -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Pearlcon Business Services — Global Industrial Sourcing & Procurement" />
-    <meta name="twitter:description"
-        content="UK-based sourcing, procurement and consultancy partner for oil & gas, petrochemical and industrial plants worldwide." />
+    <meta name="twitter:title" content="Pearlcon — Global Industrial Sourcing &amp; Procurement" />
+    <meta name="twitter:description" content="UK-based industrial sourcing, MRO spare parts &amp; procurement partner for oil, gas, petrochemical and process plants worldwide." />
     <meta name="twitter:image" content="https://pearlcon.com/assets/img/logo.jpeg" />
 
     <!-- ================= AI / LLM CRAWLER TAGS ================= -->
@@ -2067,6 +2061,7 @@
         .marquee-track span img {
             width: 150px;
             height: 80px;
+            object-fit: contain;
         }
 
         .marquee-track span:hover {
@@ -3366,211 +3361,209 @@
 
 
                     <span>
-                        <img src="{{ asset('assets/img/ara.jpg') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/ara.jpg') }}" alt="ARA" width="112" height="80">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/1.jpeg') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/1.jpeg') }}" alt="ARA" width="150" height="25">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/2.jpeg') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/2.jpeg') }}" alt="ARA" width="150" height="27">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/3.jpeg') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/3.jpeg') }}" alt="ARA" width="150" height="28">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/4.jpeg') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/4.jpeg') }}" alt="ARA" width="150" height="55">
                     </span>
 
                     <span>
-                        <img src="{{ asset('assets/img/5.jpg') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/5.jpg') }}" alt="ARA" width="150" height="72">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/6.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/6.png') }}" alt="ARA" width="120" height="80">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/7.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/7.png') }}" alt="ARA" width="150" height="72">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/8.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/8.png') }}" alt="ARA" width="103" height="80">
                     </span>
 
                     <span>
-                        <img src="{{ asset('assets/img/9.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/9.png') }}" alt="ARA" width="143" height="80">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/10.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/10.png') }}" alt="ARA" width="150" height="68">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/11.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/11.png') }}" alt="ARA" width="150" height="48">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/12.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/12.png') }}" alt="ARA" width="150" height="43">
                     </span>
 
                     <span>
-                        <img src="{{ asset('assets/img/13.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/13.png') }}" alt="ARA" width="150" height="43">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/14.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/14.png') }}" alt="ARA" width="150" height="72">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/15.jpg') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/15.jpg') }}" alt="ARA" width="148" height="80">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/16.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/16.png') }}" alt="ARA" width="150" height="69">
                     </span>
 
                     <span>
-                        <img src="{{ asset('assets/img/17.jpg') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/17.jpg') }}" alt="ARA" width="118" height="80">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/18.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/18.png') }}" alt="ARA" width="150" height="79">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/19.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/19.png') }}" alt="ARA" width="150" height="43">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/20.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/20.png') }}" alt="ARA" width="80" height="80">
                     </span>
 
                     <span>
-                        <img src="{{ asset('assets/img/21.jpg') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/21.jpg') }}" alt="ARA" width="129" height="80">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/22.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/22.png') }}" alt="ARA" width="150" height="43">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/23.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/23.png') }}" alt="ARA" width="150" height="57">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/24.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/24.png') }}" alt="ARA" width="142" height="80">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/25.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/25.png') }}" alt="ARA" width="80" height="80">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/26.jpg') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/26.jpg') }}" alt="ARA" width="150" height="78">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/27.png') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/27.png') }}" alt="ARA" width="143" height="80">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/28.jpg') }}" alt="ARA">
+                        <img src="{{ asset('assets/opt/img/28.jpg') }}" alt="ARA" width="143" height="80">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/schenck-process-vector-logo.png') }}" alt="Schenck Process OEM Brand Partner">
+                        <img src="{{ asset('assets/opt/img/schenck-process-vector-logo.png') }}" alt="Schenck Process OEM Brand Partner" width="150" height="39">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/images.jpg') }}" alt="OEM Industrial Manufacturer Brand 1">
+                        <img src="{{ asset('assets/opt/img/images.jpg') }}" alt="OEM Industrial Manufacturer Brand 1" width="150" height="49">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/images (1).jpg') }}" alt="OEM Industrial Manufacturer Brand 2">
+                        <img src="{{ asset('assets/opt/img/images (1).jpg') }}" alt="OEM Industrial Manufacturer Brand 2" width="114" height="80">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/images (2).png') }}" alt="OEM Industrial Manufacturer Brand 3">
+                        <img src="{{ asset('assets/opt/img/images (2).png') }}" alt="OEM Industrial Manufacturer Brand 3" width="150" height="62">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture1.PNG') }}" alt="OEM Industrial Equipment Brand 1">
+                        <img src="{{ asset('assets/opt/img/Capture1.PNG') }}" alt="OEM Industrial Equipment Brand 1" width="78" height="80">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture2.PNG') }}" alt="OEM Industrial Equipment Brand 2">
+                        <img src="{{ asset('assets/opt/img/Capture2.PNG') }}" alt="OEM Industrial Equipment Brand 2" width="150" height="51">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture4.PNG') }}" alt="OEM Industrial Equipment Brand 4">
+                        <img src="{{ asset('assets/opt/img/Capture4.PNG') }}" alt="OEM Industrial Equipment Brand 4" width="150" height="58">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture5.PNG') }}" alt="OEM Industrial Equipment Brand 5">
+                        <img src="{{ asset('assets/opt/img/Capture5.PNG') }}" alt="OEM Industrial Equipment Brand 5" width="150" height="45">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture6.PNG') }}" alt="OEM Industrial Equipment Brand 6">
+                        <img src="{{ asset('assets/opt/img/Capture6.PNG') }}" alt="OEM Industrial Equipment Brand 6" width="150" height="62">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture7.PNG') }}" alt="OEM Industrial Equipment Brand 7">
+                        <img src="{{ asset('assets/opt/img/Capture7.PNG') }}" alt="OEM Industrial Equipment Brand 7" width="150" height="41">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture8.PNG') }}" alt="OEM Industrial Equipment Brand 8">
+                        <img src="{{ asset('assets/opt/img/Capture8.PNG') }}" alt="OEM Industrial Equipment Brand 8" width="134" height="80">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture9.PNG') }}" alt="OEM Industrial Equipment Brand 9">
+                        <img src="{{ asset('assets/opt/img/Capture9.PNG') }}" alt="OEM Industrial Equipment Brand 9" width="150" height="74">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture10.PNG') }}" alt="OEM Industrial Equipment Brand 10">
+                        <img src="{{ asset('assets/opt/img/Capture10.PNG') }}" alt="OEM Industrial Equipment Brand 10" width="150" height="57">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture11.PNG') }}" alt="OEM Industrial Equipment Brand 11">
+                        <img src="{{ asset('assets/opt/img/Capture11.PNG') }}" alt="OEM Industrial Equipment Brand 11" width="139" height="80">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture12.PNG') }}" alt="OEM Industrial Equipment Brand 12">
+                        <img src="{{ asset('assets/opt/img/Capture12.PNG') }}" alt="OEM Industrial Equipment Brand 12" width="150" height="37">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture13.PNG') }}" alt="OEM Industrial Equipment Brand 13">
+                        <img src="{{ asset('assets/opt/img/Capture13.PNG') }}" alt="OEM Industrial Equipment Brand 13" width="150" height="34">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture14.PNG') }}" alt="OEM Industrial Equipment Brand 14">
+                        <img src="{{ asset('assets/opt/img/Capture14.PNG') }}" alt="OEM Industrial Equipment Brand 14" width="150" height="31">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture15.PNG') }}" alt="OEM Industrial Equipment Brand 15">
+                        <img src="{{ asset('assets/opt/img/Capture15.PNG') }}" alt="OEM Industrial Equipment Brand 15" width="150" height="74">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture16.PNG') }}" alt="OEM Industrial Equipment Brand 16">
+                        <img src="{{ asset('assets/opt/img/Capture16.PNG') }}" alt="OEM Industrial Equipment Brand 16" width="150" height="48">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture17.PNG') }}" alt="OEM Industrial Equipment Brand 17">
+                        <img src="{{ asset('assets/opt/img/Capture17.PNG') }}" alt="OEM Industrial Equipment Brand 17" width="150" height="46">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture18.PNG') }}" alt="OEM Industrial Equipment Brand 18">
+                        <img src="{{ asset('assets/opt/img/Capture18.PNG') }}" alt="OEM Industrial Equipment Brand 18" width="135" height="80">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture19.PNG') }}" alt="OEM Industrial Equipment Brand 19">
+                        <img src="{{ asset('assets/opt/img/Capture19.PNG') }}" alt="OEM Industrial Equipment Brand 19" width="150" height="55">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture20.PNG') }}" alt="OEM Industrial Equipment Brand 20">
+                        <img src="{{ asset('assets/opt/img/Capture20.PNG') }}" alt="OEM Industrial Equipment Brand 20" width="150" height="45">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture21.PNG') }}" alt="OEM Industrial Equipment Brand 21">
+                        <img src="{{ asset('assets/opt/img/Capture21.PNG') }}" alt="OEM Industrial Equipment Brand 21" width="150" height="69">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture22.PNG') }}" alt="OEM Industrial Equipment Brand 22">
+                        <img src="{{ asset('assets/opt/img/Capture22.PNG') }}" alt="OEM Industrial Equipment Brand 22" width="150" height="47">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture23.PNG') }}" alt="OEM Industrial Equipment Brand 23">
+                        <img src="{{ asset('assets/opt/img/Capture23.PNG') }}" alt="OEM Industrial Equipment Brand 23" width="150" height="44">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture24.PNG') }}" alt="OEM Industrial Equipment Brand 24">
+                        <img src="{{ asset('assets/opt/img/Capture24.PNG') }}" alt="OEM Industrial Equipment Brand 24" width="150" height="53">
                     </span>
                     <span>
-                        <img src="{{ asset('assets/img/Capture25.PNG') }}" alt="OEM Industrial Equipment Brand 25">
+                        <img src="{{ asset('assets/opt/img/Capture25.PNG') }}" alt="OEM Industrial Equipment Brand 25" width="150" height="53">
                     </span>
 
 
 
                     <span>
-                        <img src="{{ asset('assets/img/atec.jpg') }}" alt="ATEC">
+                        <img src="{{ asset('assets/opt/img/atec.jpg') }}" alt="ATEC" width="112" height="80">
                     </span>
 
                     <span>
-                        <img src="{{ asset('assets/img/atlas.jpg') }}" alt="Atlas">
+                        <img src="{{ asset('assets/opt/img/atlas.jpg') }}" alt="Atlas" width="112" height="80">
                     </span>
 
                     <span>
-                        <img src="{{ asset('assets/img/baldon.jpg') }}" alt="Baldon">
+                        <img src="{{ asset('assets/opt/img/baldon.jpg') }}" alt="Baldon" width="112" height="80">
                     </span>
 
                     <span>
-                        <img src="{{ asset('assets/img/images (1).png') }}" alt="Bentley">
+                        <img src="{{ asset('assets/opt/img/images (1).png') }}" alt="Bentley" width="133" height="80">
                     </span>
-
-
 
 
 
 
 
+
+
                     <span>
-                        <img src="{{ asset('assets/img/emerson.jpg') }}" alt="Emerson">
+                        <img src="{{ asset('assets/opt/img/emerson.jpg') }}" alt="Emerson" width="112" height="80">
                     </span>
-
-
 
 
 
@@ -3584,8 +3577,10 @@
 
 
 
+
+
                     <span>
-                        <img src="{{ asset('assets/img/schenck.jpg') }}" alt="Schenck">
+                        <img src="{{ asset('assets/opt/img/schenck.jpg') }}" alt="Schenck" width="112" height="80">
                     </span>
 
 
@@ -3593,13 +3588,13 @@
 
 
                     <span>
-                        <img src="{{ asset('assets/img/images.png') }}" alt="Swagelok">
+                        <img src="{{ asset('assets/opt/img/images.png') }}" alt="Swagelok" width="143" height="80">
                     </span>
 
 
 
                     <span>
-                        <img src="{{ asset('assets/img/westminster.jpg') }}" alt="Westminster">
+                        <img src="{{ asset('assets/opt/img/westminster.jpg') }}" alt="Westminster" width="112" height="80">
                     </span>
 
 
@@ -3665,7 +3660,7 @@
                 </div>
             </div>
             <div class="item">
-                <img src="/assets/img/iso.jpeg" alt="ISO 9001 Certified Quality Procurement Partner">
+                <img src="/assets/img/iso.jpeg" alt="ISO 9001 Certified Quality Procurement Partner" width="119" height="131">
                 <div>
                     
                 </div>
@@ -3704,41 +3699,41 @@
 
                     <span>
 
-                        <img src="{{ asset('assets/client/client1.jpg') }}" alt="Pearlcon Industrial Client Logo 1">
+                        <img src="{{ asset('assets/opt/client/client1.jpg') }}" alt="Pearlcon Industrial Client Logo 1" width="150" height="57">
 
                     </span>
 
                     <span>
 
-                        <img src="{{ asset('assets/client/client2.jpg') }}" alt="Pearlcon Industrial Client Logo 2">
+                        <img src="{{ asset('assets/opt/client/client2.jpg') }}" alt="Pearlcon Industrial Client Logo 2" width="150" height="57">
 
                     </span>
 
                     <span>
 
-                        <img src="{{ asset('assets/client/client3.jpg') }}" alt="Pearlcon Industrial Client Logo 3">
+                        <img src="{{ asset('assets/opt/client/client3.jpg') }}" alt="Pearlcon Industrial Client Logo 3" width="150" height="57">
 
                     </span>
 
                     <!--<span>-->
 
-                    <!--    <img src="{{ asset('assets/client/client4.jpg') }}" alt="Pearlcon Industrial Client Logo 4">-->
+                    <!--    <img src="{{ asset('assets/opt/client/client4.jpg') }}" alt="Pearlcon Industrial Client Logo 4" width="150" height="57">-->
 
                     <!--</span>-->
 
                     <!--<span>-->
 
-                    <!--    <img src="{{ asset('assets/client/client5.jpg') }}" alt="Pearlcon Industrial Client Logo 5">-->
+                    <!--    <img src="{{ asset('assets/opt/client/client5.jpg') }}" alt="Pearlcon Industrial Client Logo 5" width="150" height="57">-->
 
                     <!--</span>-->
                     <!--<span>-->
 
-                    <!--    <img src="{{ asset('assets/client/client6.jpg') }}" alt="Pearlcon Industrial Client Logo 6">-->
+                    <!--    <img src="{{ asset('assets/opt/client/client6.jpg') }}" alt="Pearlcon Industrial Client Logo 6" width="150" height="57">-->
                     <!--</span>-->
 
                     <span>
 
-                        <img src="{{ asset('assets/client/client7.jpg') }}" alt="Pearlcon Industrial Client Logo 7">
+                        <img src="{{ asset('assets/opt/client/client7.jpg') }}" alt="Pearlcon Industrial Client Logo 7" width="150" height="57">
 
                     </span>
 
@@ -3746,132 +3741,132 @@
 
                     <span>
 
-                        <img src="{{ asset('assets/client/client9.jpg') }}" alt="Pearlcon Industrial Client Logo 9">
+                        <img src="{{ asset('assets/opt/client/client9.jpg') }}" alt="Pearlcon Industrial Client Logo 9" width="150" height="57">
 
                     </span>
 
                     <span>
 
-                        <img src="{{ asset('assets/client/client10.jpg') }}" alt="Pearlcon Industrial Client Logo 10">
+                        <img src="{{ asset('assets/opt/client/client10.jpg') }}" alt="Pearlcon Industrial Client Logo 10" width="150" height="57">
 
                     </span>
 
                     <span>
 
-                        <img src="{{ asset('assets/client/client11.jpg') }}" alt="Pearlcon Industrial Client Logo 11">
+                        <img src="{{ asset('assets/opt/client/client11.jpg') }}" alt="Pearlcon Industrial Client Logo 11" width="150" height="57">
                     </span>
 
                     <span>
 
-                        <img src="{{ asset('assets/client/client12.jpg') }}" alt="Pearlcon Industrial Client Logo 12">
+                        <img src="{{ asset('assets/opt/client/client12.jpg') }}" alt="Pearlcon Industrial Client Logo 12" width="150" height="57">
 
                     </span>
 
                     <span>
 
-                        <img src="{{ asset('assets/client/client13.jpg') }}" alt="Pearlcon Industrial Client Logo 13">
+                        <img src="{{ asset('assets/opt/client/client13.jpg') }}" alt="Pearlcon Industrial Client Logo 13" width="150" height="57">
                     </span>
                     <span>
 
-                        <img src="{{ asset('assets/client/client14.jpg') }}" alt="Pearlcon Industrial Client Logo 14">
-                    </span>
-
-                    <span>
-
-                        <img src="{{ asset('assets/client/client15.png') }}" alt="Pearlcon Industrial Client Logo 15">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client16.png') }}" alt="Pearlcon Industrial Client Logo 16">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client17.png') }}" alt="Pearlcon Industrial Client Logo 17">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client18.png') }}" alt="Pearlcon Industrial Client Logo 18">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client19.jpg') }}" alt="Pearlcon Industrial Client Logo 19">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client20.png') }}" alt="Pearlcon Industrial Client Logo 20">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client21.png') }}" alt="Pearlcon Industrial Client Logo 21">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client22.png') }}" alt="Pearlcon Industrial Client Logo 22">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client23.png') }}" alt="Pearlcon Industrial Client Logo 23">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client24.jpg') }}" alt="Pearlcon Industrial Client Logo 24">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client25.jpg') }}" alt="Pearlcon Industrial Client Logo 25">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client26.png') }}" alt="Pearlcon Industrial Client Logo 26">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client27.png') }}" alt="Pearlcon Industrial Client Logo 27">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client28.jpg') }}" alt="Pearlcon Industrial Client Logo 28">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client29.jpg') }}" alt="Pearlcon Industrial Client Logo 29">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client30.png') }}" alt="Pearlcon Industrial Client Logo 30">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client31.png') }}" alt="Pearlcon Industrial Client Logo 31">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client32.jpg') }}" alt="Pearlcon Industrial Client Logo 32">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client33.jpg') }}" alt="Pearlcon Industrial Client Logo 33">
-                    </span>
-                    <span>
-
-                        <img src="{{ asset('assets/client/client34.png') }}" alt="Pearlcon Industrial Client Logo 34">
+                        <img src="{{ asset('assets/opt/client/client14.jpg') }}" alt="Pearlcon Industrial Client Logo 14" width="80" height="80">
                     </span>
 
                     <span>
 
-                        <img src="{{ asset('assets/client/client34.png') }}" alt="Pearlcon Industrial Client Logo 34">
+                        <img src="{{ asset('assets/opt/client/client15.png') }}" alt="Pearlcon Industrial Client Logo 15" width="150" height="60">
                     </span>
                     <span>
 
-                        <img src="{{ asset('assets/client/client35.jpg') }}" alt="Pearlcon Industrial Client Logo 35">
+                        <img src="{{ asset('assets/opt/client/client16.png') }}" alt="Pearlcon Industrial Client Logo 16" width="80" height="80">
                     </span>
                     <span>
 
-                        <img src="{{ asset('assets/client/client36.png') }}" alt="Pearlcon Industrial Client Logo 36">
+                        <img src="{{ asset('assets/opt/client/client17.png') }}" alt="Pearlcon Industrial Client Logo 17" width="106" height="80">
                     </span>
                     <span>
 
-                        <img src="{{ asset('assets/client/client37.png') }}" alt="Pearlcon Industrial Client Logo 37">
+                        <img src="{{ asset('assets/opt/client/client18.png') }}" alt="Pearlcon Industrial Client Logo 18" width="113" height="80">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client19.jpg') }}" alt="Pearlcon Industrial Client Logo 19" width="80" height="80">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client20.png') }}" alt="Pearlcon Industrial Client Logo 20" width="80" height="80">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client21.png') }}" alt="Pearlcon Industrial Client Logo 21" width="124" height="80">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client22.png') }}" alt="Pearlcon Industrial Client Logo 22" width="150" height="62">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client23.png') }}" alt="Pearlcon Industrial Client Logo 23" width="150" height="54">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client24.jpg') }}" alt="Pearlcon Industrial Client Logo 24" width="80" height="80">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client25.jpg') }}" alt="Pearlcon Industrial Client Logo 25" width="80" height="80">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client26.png') }}" alt="Pearlcon Industrial Client Logo 26" width="150" height="46">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client27.png') }}" alt="Pearlcon Industrial Client Logo 27" width="80" height="80">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client28.jpg') }}" alt="Pearlcon Industrial Client Logo 28" width="73" height="80">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client29.jpg') }}" alt="Pearlcon Industrial Client Logo 29" width="129" height="80">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client30.png') }}" alt="Pearlcon Industrial Client Logo 30" width="75" height="80">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client31.png') }}" alt="Pearlcon Industrial Client Logo 31" width="150" height="65">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client32.jpg') }}" alt="Pearlcon Industrial Client Logo 32" width="80" height="80">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client33.jpg') }}" alt="Pearlcon Industrial Client Logo 33" width="97" height="80">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client34.png') }}" alt="Pearlcon Industrial Client Logo 34" width="150" height="43">
+                    </span>
+
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client34.png') }}" alt="Pearlcon Industrial Client Logo 34" width="150" height="43">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client35.jpg') }}" alt="Pearlcon Industrial Client Logo 35" width="150" height="52">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client36.png') }}" alt="Pearlcon Industrial Client Logo 36" width="78" height="80">
+                    </span>
+                    <span>
+
+                        <img src="{{ asset('assets/opt/client/client37.png') }}" alt="Pearlcon Industrial Client Logo 37" width="79" height="80">
                     </span>
                     
 
@@ -4078,8 +4073,8 @@
             <div class="ind-grid r-stagger tilt-group">
                 <a href="/industries/oil-gas-petrochemicals" class="ind-card tilt">
                     <div class="img-wrap">
-                        <img src="{{ asset('assets/category/OilGasPetro.jpg') }}" alt="Oil, Gas & Petrochemicals"
-                            loading="lazy" />
+                        <img src="{{ asset('assets/opt/category/OilGasPetro.jpg') }}" alt="Oil, Gas & Petrochemicals"
+                            loading="lazy" / width="400" height="238">
                     </div>
                     <h3>Oil, Gas &amp; Petrochemicals</h3>
                     <p>Spare parts &amp; OEM supply and sourcing for upstream, midstream and downstream operators.</p>
@@ -4087,8 +4082,8 @@
 
                 <a href="/industries/mining-drilling" class="ind-card tilt">
                     <div class="img-wrap">
-                        <img src="{{ asset('assets/category/miningand-drilling.jpg') }}" alt="Mining & Drilling"
-                            loading="lazy" />
+                        <img src="{{ asset('assets/opt/category/miningand-drilling.jpg') }}" alt="Mining & Drilling"
+                            loading="lazy" / width="400" height="238">
                     </div>
                     <h3>Mining &amp; Drilling</h3>
                     <p>Rotating equipment and drilling consumables for demanding site conditions.</p>
@@ -4096,8 +4091,8 @@
 
                 <a href="/industries/industrial-process-plants" class="ind-card tilt">
                     <div class="img-wrap">
-                        <img src="{{ asset('assets/category/cement.jpg') }}" alt="Industrial & Process Plants"
-                            loading="lazy" />
+                        <img src="{{ asset('assets/opt/category/cement.jpg') }}" alt="Industrial & Process Plants"
+                            loading="lazy" / width="400" height="238">
                     </div>
                     <h3>Industrial &amp; Process Plants</h3>
                     <p>Tailored materials sourced to client drawings, samples and specification.</p>
@@ -4105,7 +4100,7 @@
 
                 <a href="/industries/railways" class="ind-card tilt">
                     <div class="img-wrap">
-                        <img src="{{ asset('assets/category/images (2).jpg') }}" alt="Railways" loading="lazy" />
+                        <img src="{{ asset('assets/opt/category/images (2).jpg') }}" alt="Railways" loading="lazy" / width="360" height="240">
                     </div>
                     <h3>Railways</h3>
                     <p>Rolling stock and infrastructure components sourced through pearlconrail.co.uk.</p>
@@ -4113,8 +4108,8 @@
 
                 <a href="/industries/water-waste-water" class="ind-card tilt">
                     <div class="img-wrap">
-                        <img src="{{ asset('assets/category/irrigation.jpg') }}" alt="Water & Waste Water"
-                            loading="lazy" />
+                        <img src="{{ asset('assets/opt/category/irrigation.jpg') }}" alt="Water & Waste Water"
+                            loading="lazy" / width="400" height="238">
                     </div>
                     <h3>Water &amp; Waste Water</h3>
                     <p>Pumps, valves and treatment equipment for municipal and industrial plants.</p>
@@ -4122,8 +4117,8 @@
 
                 <a href="/industries/chemicals-lubricants" class="ind-card tilt">
                     <div class="img-wrap">
-                        <img src="{{ asset('assets/category/chemicals.jpg') }}" alt="Chemicals & Lubricants"
-                            loading="lazy" />
+                        <img src="{{ asset('assets/opt/category/chemicals.jpg') }}" alt="Chemicals & Lubricants"
+                            loading="lazy" / width="400" height="238">
                     </div>
                     <h3>Chemicals &amp; Lubricants</h3>
                     <p>Vetted vendor relationships across specialty and bulk chemical supply.</p>
@@ -4131,8 +4126,8 @@
 
                 <a href="/industries/manufacturing-plants" class="ind-card tilt">
                     <div class="img-wrap">
-                        <img src="{{ asset('assets/category/download.jpg') }}" alt="Manufacturing Plants"
-                            loading="lazy" />
+                        <img src="{{ asset('assets/opt/category/download.jpg') }}" alt="Manufacturing Plants"
+                            loading="lazy" / width="246" height="164">
                     </div>
                     <h3>Manufacturing Plants</h3>
                     <p>Consumables and capital equipment for continuous production lines.</p>
@@ -4140,8 +4135,8 @@
 
                 <a href="/industries/lab-medical-equipment" class="ind-card tilt">
                     <div class="img-wrap">
-                        <img src="{{ asset('assets/category/medical.jpg') }}" alt="Lab & Medical Equipment"
-                            loading="lazy" />
+                        <img src="{{ asset('assets/opt/category/medical.jpg') }}" alt="Lab & Medical Equipment"
+                            loading="lazy" / width="400" height="238">
                     </div>
                     <h3>Lab &amp; Medical Equipment</h3>
                     <p>Instrumentation and controlled sourcing for UK medical device supply.</p>
@@ -4149,8 +4144,8 @@
 
                 <a href="/industries/low-cost-country-sourcing" class="ind-card tilt">
                     <div class="img-wrap">
-                        <img src="{{ asset('assets/category/handshake.jpg') }}"
-                            alt="Low Cost Country supply and sourcing" loading="lazy" />
+                        <img src="{{ asset('assets/opt/category/handshake.jpg') }}"
+                            alt="Low Cost Country supply and sourcing" loading="lazy" / width="400" height="238">
                     </div>
                     <h3>Low Cost Country supply and sourcing</h3>
                     <p>Bridging Asia Pacific and Indian manufacturing capacity into global supply.</p>
@@ -4474,8 +4469,8 @@
                 <div class="prod-card">
                     <div class="icn">
                         <div class="img-wrap">
-                            <img src="{{ asset('assets/sub/images.jpg') }}" alt="Oil, Gas & Petrochemicals"
-                                loading="lazy" />
+                            <img src="{{ asset('assets/opt/sub/images.jpg') }}" alt="Oil, Gas & Petrochemicals"
+                                loading="lazy" / width="400" height="231">
                         </div>
                     </div>
                     <h3>Valves &amp; Actuators</h3>
@@ -4486,8 +4481,8 @@
                 <div class="prod-card">
                     <div class="icn">
                         <div class="img-wrap">
-                            <img src="{{ asset('assets/sub/images1.jpg') }}" alt="Oil, Gas & Petrochemicals"
-                                loading="lazy" />
+                            <img src="{{ asset('assets/opt/sub/images1.jpg') }}" alt="Oil, Gas & Petrochemicals"
+                                loading="lazy" / width="400" height="224">
                         </div>
                     </div>
                     <h3>Pumps &amp; Seals</h3>
@@ -4498,8 +4493,8 @@
                 <div class="prod-card">
                     <div class="icn">
                         <div class="img-wrap">
-                            <img src="{{ asset('assets/sub/images2.jpg') }}" alt="Oil, Gas & Petrochemicals"
-                                loading="lazy" />
+                            <img src="{{ asset('assets/opt/sub/images2.jpg') }}" alt="Oil, Gas & Petrochemicals"
+                                loading="lazy" / width="359" height="260">
                         </div>
                     </div>
                     <h3>Instrumentation &amp; Metering</h3>
@@ -4510,8 +4505,8 @@
                 <div class="prod-card">
                     <div class="icn">
                         <div class="img-wrap">
-                            <img src="{{ asset('assets/sub/images3.jpg') }}" alt="Oil, Gas & Petrochemicals"
-                                loading="lazy" />
+                            <img src="{{ asset('assets/opt/sub/images3.jpg') }}" alt="Oil, Gas & Petrochemicals"
+                                loading="lazy" / width="400" height="224">
                         </div>
                     </div>
                     <h3>Piping, Flanges &amp; Fittings</h3>
@@ -4522,8 +4517,8 @@
                 <div class="prod-card">
                     <div class="icn">
                         <div class="img-wrap">
-                            <img src="{{ asset('assets/sub/images4.jpg') }}" alt="Oil, Gas & Petrochemicals"
-                                loading="lazy" />
+                            <img src="{{ asset('assets/opt/sub/images4.jpg') }}" alt="Oil, Gas & Petrochemicals"
+                                loading="lazy" / width="379" height="260">
                         </div>
                     </div>
                     <h3>Wellhead &amp; Fire Safety</h3>
@@ -4534,8 +4529,8 @@
                 <div class="prod-card">
                     <div class="icn">
                         <div class="img-wrap">
-                            <img src="{{ asset('assets/sub/images5.jpg') }}" alt="Oil, Gas & Petrochemicals"
-                                loading="lazy" />
+                            <img src="{{ asset('assets/opt/sub/images5.jpg') }}" alt="Oil, Gas & Petrochemicals"
+                                loading="lazy" / width="390" height="260">
                         </div>
                     </div>
                     <h3>Electrical Equipment</h3>

@@ -6,11 +6,11 @@
     <meta name="csrf-token" content="{{ csrf_token() }}" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Our Valued Clients — Pearlcon Business Services</title>
-    <meta name="description"
-        content="Pearlcon Business Services Ltd — Global sourcing partner serving leading industrial clients, oil &amp; gas, petrochemical, and manufacturing operators worldwide." />
+    <meta name="description" content="Global sourcing partner serving leading oil &amp; gas, petrochemical, railway and industrial manufacturing clients worldwide." />
     <!-- ================= SEO META KEYWORDS (250 MASTER KEYWORDS) ================= -->
     <meta name="keywords" content="industrial sourcing, procurement services, oil and gas suppliers, petrochemical equipment, MRO spare parts, UK procurement company, global supply chain, industrial equipment supplier, manufacturing sourcing company, procurement of equipment, global procurement company, global procurement services, industrial procurement, industrial purchasing, industrial supply chain solutions, international procurement company, equipment procurement services, industrial equipment procurement, industrial sourcing company, procurement sourcing, manufacturing procurement, procurement solutions, sourcing manufacturers, strategic procurement solutions, engineering materials supplier, engineered equipment sourcing, epc equipment suppliers, industrial project sourcing, project equipment suppliers, project material supply, engineering procurement, engineering procurement services, project procurement services, technical procurement, technical procurement services, epc procurement services, epc supply chain services, procurement support for epc contractors, project materials procurement, project procurement company, industrial rfq sourcing, expediting procurement, supplier identification, supplier identification services, vendor sourcing services, procurement and expediting services, procurement expediting services, global sourcing companies, global procurement and sourcing, global supplier sourcing, global sourcing and procurement, global sourcing procurement, global sourcing specialist, procurement outsourcing, purchasing outsourcing, industrial maintenance supplies, industrial mro products, industrial mro suppliers, mro and industrial supply, mro distribution companies, mro industrial supplies, mro procurement, mro products, mro purchasing, mro sourcing, mro supplier uk, mro suppliers uk, mro supply, mro supply companies, supply mro, industrial maintenance spare parts, industrial mro supplier, mro spare parts supplier, oilfield mro supplies, mro procurement services, components supplier, industrial components supplier, industrial parts distributor, industrial spare, industrial spare parts, machinery spare parts, machinery spares, spare parts machinery, spare parts suppliers, industrial parts sourcing, industrial spare products, critical spare parts procurement, industrial spare parts sourcing, mechanical spare parts supplier, replacement industrial parts, genuine industrial spare parts, non oem spare parts, oem industrial spare parts, oem spare parts supplier, manufacturer spare parts, hard to source industrial parts, obsolete industrial spare parts, air compressor spare parts, air compressor spares, compressor spare parts, compressor spares, spare compressor, valve spare parts supplier, bearing and seal suppliers, instrumentation spare parts, electrical equipment spare parts, oilfield procurement services, oil &amp; gas procurement, oil and gas procurement, oil and gas procurement companies, oil and gas procurement services, oil and gas supply chain and procurement, equipment sourcing for oil and gas, oil and gas equipment procurement, procurement services for oil and gas, equipment in oil and gas industry, oil &amp; gas equipment, oil and gas equipment, oil and gas process equipment, oil and gas production equipment, oil and gas tools and equipment, oilfield equipment suppliers, oilfield supplies, process equipment in oil and gas, production equipment oil and gas, oil &amp; gas process equipment, supply oilfield, wellhead equipment suppliers, obsolete oilfield equipment sourcing, oil and gas instrumentation suppliers, oil and gas spare parts supplier, oil production equipment suppliers, oilfield compressor suppliers, oilfield electrical equipment suppliers, oilfield hoses and fittings, oilfield pumps suppliers, oilfield valves and fittings suppliers, upstream oil and gas suppliers, wellhead spare parts, oil field equipment manufacturers, mining procurement, mining procurement services, drill pipe suppliers, drilling equipment suppliers, drilling supplies, drilling tools suppliers, mud pump suppliers, oil rig suppliers, downhole tools suppliers, artificial lift equipment suppliers, casing and tubing suppliers oil and gas, drill bits suppliers oil and gas, oilfield drilling consumables, well completion equipment suppliers" />
 
+    <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://pearlcon.com/clients" />
     <meta property="og:title" content="Our Valued Clients — Pearlcon Business Services" />
     <meta property="og:url" content="https://pearlcon.com/clients" />
@@ -167,6 +167,8 @@
         .client-card img {
             max-height: 70px;
             max-width: 140px;
+            width: auto;
+            height: auto;
             object-fit: contain;
             filter: grayscale(10%);
             transition: filter 0.3s;
@@ -258,46 +260,46 @@
     <div class="clients-section">
         <div class="wrap">
             <div class="clients-grid">
-                <div class="client-card"><img src="{{ asset('assets/client/client1.jpg') }}" alt="Client 1"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client2.jpg') }}" alt="Client 2"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client3.jpg') }}" alt="Client 3"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client7.jpg') }}" alt="Client 7"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client9.jpg') }}" alt="Client 9"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client10.jpg') }}" alt="Client 10"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client11.jpg') }}" alt="Client 11"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client12.jpg') }}" alt="Client 12"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client13.jpg') }}" alt="Client 13"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client14.jpg') }}" alt="Client 14"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client15.png') }}" alt="Client 15"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client16.png') }}" alt="Client 16"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client17.png') }}" alt="Client 17"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client18.png') }}" alt="Client 18"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client19.jpg') }}" alt="Client 19"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client20.png') }}" alt="Client 20"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client21.png') }}" alt="Client 21"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client22.png') }}" alt="Client 22"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client23.png') }}" alt="Client 23"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client24.jpg') }}" alt="Client 24"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client25.jpg') }}" alt="Client 25"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client26.png') }}" alt="Client 26"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client27.png') }}" alt="Client 27"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client28.jpg') }}" alt="Client 28"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client29.jpg') }}" alt="Client 29"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client30.png') }}" alt="Client 30"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client31.png') }}" alt="Client 31"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client32.jpg') }}" alt="Client 32"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client33.jpg') }}" alt="Client 33"></div>
-                <div class="client-card"><img src="{{ asset('assets/client/client34.png') }}" alt="Client 34"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client1.jpg') }}" alt="Client 1" width="150" height="57"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client2.jpg') }}" alt="Client 2" width="150" height="57"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client3.jpg') }}" alt="Client 3" width="150" height="57"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client7.jpg') }}" alt="Client 7" width="150" height="57"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client9.jpg') }}" alt="Client 9" width="150" height="57"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client10.jpg') }}" alt="Client 10" width="150" height="57"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client11.jpg') }}" alt="Client 11" width="150" height="57"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client12.jpg') }}" alt="Client 12" width="150" height="57"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client13.jpg') }}" alt="Client 13" width="150" height="57"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client14.jpg') }}" alt="Client 14" width="80" height="80"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client15.png') }}" alt="Client 15" width="150" height="60"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client16.png') }}" alt="Client 16" width="80" height="80"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client17.png') }}" alt="Client 17" width="106" height="80"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client18.png') }}" alt="Client 18" width="113" height="80"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client19.jpg') }}" alt="Client 19" width="80" height="80"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client20.png') }}" alt="Client 20" width="80" height="80"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client21.png') }}" alt="Client 21" width="124" height="80"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client22.png') }}" alt="Client 22" width="150" height="62"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client23.png') }}" alt="Client 23" width="150" height="54"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client24.jpg') }}" alt="Client 24" width="80" height="80"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client25.jpg') }}" alt="Client 25" width="80" height="80"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client26.png') }}" alt="Client 26" width="150" height="46"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client27.png') }}" alt="Client 27" width="80" height="80"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client28.jpg') }}" alt="Client 28" width="73" height="80"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client29.jpg') }}" alt="Client 29" width="129" height="80"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client30.png') }}" alt="Client 30" width="75" height="80"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client31.png') }}" alt="Client 31" width="150" height="65"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client32.jpg') }}" alt="Client 32" width="80" height="80"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client33.jpg') }}" alt="Client 33" width="97" height="80"></div>
+                <div class="client-card"><img src="{{ asset('assets/opt/client/client34.png') }}" alt="Client 34" width="150" height="43"></div>
                 <div class="client-card">
-                    <img src="{{ asset('assets/client/client35.jpg') }}" alt="Pearlcon Industrial Client Logo">
+                    <img src="{{ asset('assets/opt/client/client35.jpg') }}" alt="Pearlcon Industrial Client Logo" width="150" height="52">
                 </div>
 
                 <div class="client-card">
-                    <img src="{{ asset('assets/client/client36.png') }}" alt="Pearlcon Industrial Client Logo">
+                    <img src="{{ asset('assets/opt/client/client36.png') }}" alt="Pearlcon Industrial Client Logo" width="78" height="80">
                 </div>
 
                 <div class="client-card">
-                    <img src="{{ asset('assets/client/client37.png') }}" alt="Pearlcon Industrial Client Logo">
+                    <img src="{{ asset('assets/opt/client/client37.png') }}" alt="Pearlcon Industrial Client Logo" width="79" height="80">
                 </div>
 
                

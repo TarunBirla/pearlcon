@@ -20,6 +20,7 @@
         color: var(--footer-text-mute) !important;
     }
 
+    footer .foot-col .foot-col-title,
     footer .foot-col h5,
     footer .foot-brand strong {
         color: #ffffff !important;
@@ -60,6 +61,15 @@
         color: #ffffff !important;
         text-decoration: underline !important;
     }
+    footer .foot-col .foot-col-title {
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 11px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: #ffffff;
+        font-weight: 600;
+        margin-bottom: 18px;
+    }
 </style>
 
 <footer>
@@ -68,7 +78,7 @@
             <div class="foot-brand">
                 <a href="/" class="brand">
                     <span class="brand-mark">
-                        <img src="/assets/img/logo.jpeg" alt="Pearlcon Logo" />
+                        <img src="/assets/opt/img/logo-sm.jpeg" alt="Pearlcon Logo" / width="72" height="50">
                     </span>
                     <span class="brand-text"><strong style="color: #fff">PEARLCON</strong><span style="color: #fff">Your supply and sourcing Partner</span></span>
                 </a>
@@ -77,7 +87,7 @@
                 </p>
             </div>
             <div class="foot-col">
-                <h5>Navigate</h5>
+                <div class="foot-col-title">Navigate</div>
                 <ul>
                     <li><a href="/#industries">Industries</a></li>
                     <li><a href="/#why">Solutions</a></li>
@@ -89,7 +99,7 @@
                 </ul>
             </div>
             <div class="foot-col">
-                <h5>Company</h5>
+                <div class="foot-col-title">Company</div>
                 <ul>
                     <li><a href="/about">About</a></li>
                     <li><a href="/#global">Global network</a></li>
@@ -99,7 +109,7 @@
                 </ul>
             </div>
             <div class="foot-col">
-                <h5>Contact</h5>
+                <div class="foot-col-title">Contact</div>
                 <ul>
                     <li>38f, Chigwell Ln, Debden, Loughton IG10 3NY, United Kingdom</li>
                     <li><a href="mailto:sales@pearlcon.com">sales@pearlcon.com</a></li>

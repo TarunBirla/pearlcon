@@ -476,7 +476,7 @@ li.has-mega.open .mega-panel {
         <div class="wrap mainbar-inner">
             <a href="/" class="brand">
                 <span class="brand-mark">
-                    <img src="/assets/img/logo.jpeg" alt="Pearlcon Logo" />
+                    <img src="/assets/opt/img/logo-sm.jpeg" alt="Pearlcon Logo" / width="72" height="50">
                 </span>
                 <span class="brand-text"><strong>PEARLCON</strong><span>Your supply and sourcing Partner</span></span>
             </a>
