@@ -50,7 +50,6 @@
         color: #ffffff !important;
         padding: 6px 12px !important;
         border-radius: 6px !important;
-        border: 1px solid rgba(255, 255, 255, 0.35) !important;
         box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12) !important;
         transition: all 0.25s ease !important;
     }
@@ -83,7 +82,7 @@
                     <li><a href="/#industries">Industries</a></li>
                     <li><a href="/#why">Solutions</a></li>
                     <li><a href="/project-procurement">Project Procurement</a></li>
-                    <li><a href="/#process">Process</a></li>
+                    <li><a href="/process">Process</a></li>
                     <li><a href="/our-products">Products</a></li>
                     <li><a href="/brands">Brands</a></li>
                     <li><a href="/clients">Clients</a></li>
@@ -92,9 +91,10 @@
             <div class="foot-col">
                 <h5>Company</h5>
                 <ul>
-                    <li><a href="/#about">About</a></li>
+                    <li><a href="/about">About</a></li>
                     <li><a href="/#global">Global network</a></li>
                     <li><a href="/clients">Clients</a></li>
+                    <li><a href="/blogs">Blogs</a></li>
                     <li><a href="/contact">Contact</a></li>
                 </ul>
             </div>
@@ -104,11 +104,7 @@
                     <li>38f, Chigwell Ln, Debden, Loughton IG10 3NY, United Kingdom</li>
                     <li><a href="mailto:sales@pearlcon.com">sales@pearlcon.com</a></li>
                     <li><a href="tel:+441234440530">+44 1234 440530</a></li>
-                    <li style="margin-top: 6px; margin-bottom: 6px;">
-                        <a href="https://pearlconrail.com" target="_blank" rel="noopener" class="rail-link-highlight">
-                            https://pearlconrail.com
-                        </a>
-                    </li>
+                    
                     <li>
                         <a href="https://www.linkedin.com/company/pearlcon-business-services-ltd/about/?viewAsMember=true" target="_blank" rel="noopener" aria-label="LinkedIn" style="display:inline-flex;align-items:center;gap:8px;">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">

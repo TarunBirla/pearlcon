@@ -3424,70 +3424,66 @@
                 <!-- SIDEBAR -->
                 <aside class="pi-sidebar">
                     <div class="pi-group">
-                        <div class="pi-group-title">Industries</div>
-                        <ul class="pi-tabs">
-                            <li>
-                                <button class="pi-tab" data-target="ind-oilgas"
-                                    data-hash="oil,oilgas,oil-gas,oil-gas-petrochemicals">
-                                    Oil, Gas &amp; Petrochemicals
-                                </button>
-                            </li>
-                            <li>
-                                <button class="pi-tab" data-target="ind-aerospace"
-                                    data-hash="aerospace,aviation,aerospace-aviation">
-                                    Aerospace &amp; Aviation
-                                </button>
-                            </li>
-                            <li>
-                                <button class="pi-tab" data-target="ind-chemicals"
-                                    data-hash="chemicals,lubricants,chemicals-lubricants">
-                                    Chemicals &amp; Lubricants
-                                </button>
-                            </li>
-                            <li>
-                                <button class="pi-tab" data-target="ind-security"
-                                    data-hash="security,counter-terrorism">
-                                    Security &amp; Counter Terrorism
-                                </button>
-                            </li>
-                            <li>
-                                <button class="pi-tab" data-target="ind-industrial"
-                                    data-hash="industrial,industrial-plants">
-                                    Industrial Plants
-                                </button>
-                            </li>
-                            <li>
-                                <button class="pi-tab" data-target="ind-mining"
-                                    data-hash="mining,drilling,mining-drilling">
-                                    Mining &amp; Drilling
-                                </button>
-                            </li>
-                            <li>
-                                <button class="pi-tab" data-target="ind-water"
-                                    data-hash="water,irrigation,water-irrigation">
-                                    Water &amp; Irrigation
-                                </button>
-                            </li>
-                            <li>
-                                <button class="pi-tab" data-target="ind-lowcost"
-                                    data-hash="lowcost,low-cost-country-sourcing,lcc">
-                                    Low Cost Country Sourcing
-                                </button>
-                            </li>
-                            <li>
-                                <button class="pi-tab" data-target="ind-lab" data-hash="lab,lab-equipment">
-                                    Aviation and Defence
-                                </button>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="pi-group">
-                        <div class="pi-group-title">Products</div>
+                        <div class="pi-group-title">Product Categories</div>
                         <ul class="pi-tabs">
                             <li>
                                 <button class="pi-tab active" data-target="prod-all"
                                     data-hash="products,all,all-products,catalogue">
                                     All Product Categories
+                                </button>
+                            </li>
+                            <li>
+                                <button class="pi-tab" data-target="cat-heat-exchangers"
+                                    data-hash="heat-exchangers,heat-exchangers-parts">
+                                    Heat Exchangers Parts
+                                </button>
+                            </li>
+                            <li>
+                                <button class="pi-tab" data-target="cat-hvac"
+                                    data-hash="hvac,hvac-equipment">
+                                    HVAC Equipment
+                                </button>
+                            </li>
+                            <li>
+                                <button class="pi-tab" data-target="cat-valves"
+                                    data-hash="valves,valves-valve-parts">
+                                    Valves &amp; Valve Parts
+                                </button>
+                            </li>
+                            <li>
+                                <button class="pi-tab" data-target="cat-security"
+                                    data-hash="security">
+                                    Security
+                                </button>
+                            </li>
+                            <li>
+                                <button class="pi-tab" data-target="cat-pumps"
+                                    data-hash="pumps,pumps-seals">
+                                    Pumps &amp; Seals
+                                </button>
+                            </li>
+                            <li>
+                                <button class="pi-tab" data-target="cat-instrumentation"
+                                    data-hash="instrumentation,instrumentation-metering">
+                                    Instrumentation &amp; Metering
+                                </button>
+                            </li>
+                            <li>
+                                <button class="pi-tab" data-target="cat-piping"
+                                    data-hash="piping,piping-flanges-fittings">
+                                    Piping, Flanges &amp; Fittings
+                                </button>
+                            </li>
+                            <li>
+                                <button class="pi-tab" data-target="cat-wellhead"
+                                    data-hash="wellhead,wellhead-fire-safety">
+                                    Wellhead &amp; Fire Safety
+                                </button>
+                            </li>
+                            <li>
+                                <button class="pi-tab" data-target="cat-electrical"
+                                    data-hash="electrical,electrical-equipment">
+                                    Electrical Equipment
                                 </button>
                             </li>
                         </ul>
@@ -4115,7 +4111,7 @@
                         </p>
 
                         <div class="pi-prod-groups" style="margin-top: 30px">
-                            <div class="pi-prod-group">
+                            <div class="pi-prod-group" data-category="cat-heat-exchangers">
                                 <h3>Heat Exchangers Parts</h3>
                                 <div class="pi-item-grid">
                                     <a href="#">Heat Exchanger, Air Cooled</a>
@@ -4127,7 +4123,7 @@
                                 </div>
                             </div>
 
-                            <div class="pi-prod-group">
+                            <div class="pi-prod-group" data-category="cat-hvac">
                                 <h3>HVAC Equipment</h3>
                                 <div class="pi-item-grid">
                                     <a href="#">Air Conditioner Accessories</a>
@@ -4148,7 +4144,7 @@
                                 </div>
                             </div>
 
-                            <div class="pi-prod-group">
+                            <div class="pi-prod-group" data-category="cat-valves">
                                 <h3>Valves &amp; Valve Parts</h3>
                                 <div class="pi-item-grid">
                                     <a href="#">Valve, Ball, Alloy</a>
@@ -4180,7 +4176,7 @@
                                 </div>
                             </div>
 
-                            <div class="pi-prod-group">
+                            <div class="pi-prod-group" data-category="cat-security">
                                 <h3>Security</h3>
                                 <div class="pi-item-grid">
                                     <a href="#">CCTV Surveillance</a>
@@ -4204,7 +4200,7 @@
                                 </div>
                             </div>
 
-                            <div class="pi-prod-group">
+                            <div class="pi-prod-group" data-category="cat-pumps">
                                 <h3>Pumps &amp; Seals</h3>
                                 <div class="pi-item-grid">
                                     <a href="#">Pumps</a>
@@ -4214,7 +4210,7 @@
                                 </div>
                             </div>
 
-                            <div class="pi-prod-group">
+                            <div class="pi-prod-group" data-category="cat-instrumentation">
                                 <h3>Instrumentation &amp; Metering</h3>
                                 <div class="pi-item-grid">
                                     <a href="#">Analyzers</a>
@@ -4224,7 +4220,7 @@
                                 </div>
                             </div>
 
-                            <div class="pi-prod-group">
+                            <div class="pi-prod-group" data-category="cat-piping">
                                 <h3>Piping, Flanges &amp; Fittings</h3>
                                 <div class="pi-item-grid">
                                     <a href="#">Pipes</a>
@@ -4234,7 +4230,7 @@
                                 </div>
                             </div>
 
-                            <div class="pi-prod-group">
+                            <div class="pi-prod-group" data-category="cat-wellhead">
                                 <h3>Wellhead &amp; Fire Safety</h3>
                                 <div class="pi-item-grid">
                                     <a href="#">Wellhead Control Panels</a>
@@ -4243,7 +4239,7 @@
                                 </div>
                             </div>
 
-                            <div class="pi-prod-group">
+                            <div class="pi-prod-group" data-category="cat-electrical">
                                 <h3>Electrical Equipment</h3>
                                 <div class="pi-item-grid">
                                     <a href="#">Detectors</a>
@@ -4261,7 +4257,7 @@
     @include('partials.footer')
 
     <script>
-        // tab switching for Products & Industries, with hash routing
+        // tab switching for Product Categories, with hash routing
         (function () {
             var tabs = Array.prototype.slice.call(
                 document.querySelectorAll(".pi-tab"),
@@ -4269,6 +4265,10 @@
             var panels = Array.prototype.slice.call(
                 document.querySelectorAll(".pi-panel"),
             );
+            var prodGroups = Array.prototype.slice.call(
+                document.querySelectorAll("#prod-all .pi-prod-group"),
+            );
+            var prodPanelTitle = document.querySelector("#prod-all h2");
             var DEFAULT_TARGET = "prod-all";
 
             function activate(targetId, opts) {
@@ -4279,15 +4279,35 @@
                     t.classList.toggle("active", isMatch);
                     if (isMatch) matchedTab = t;
                 });
+
+                var isCategory = targetId && targetId.indexOf("cat-") === 0;
+                var panelTarget = isCategory ? "prod-all" : targetId;
+
                 panels.forEach(function (p) {
-                    p.classList.toggle("active", p.id === targetId);
+                    p.classList.toggle("active", p.id === panelTarget);
                 });
-                if (opts.scroll && matchedTab) {
+
+                if (panelTarget === "prod-all") {
+                    prodGroups.forEach(function (grp) {
+                        if (!isCategory || grp.getAttribute("data-category") === targetId) {
+                            grp.style.display = "";
+                        } else {
+                            grp.style.display = "none";
+                        }
+                    });
+                    if (prodPanelTitle) {
+                        prodPanelTitle.textContent = isCategory && matchedTab
+                            ? matchedTab.textContent.trim()
+                            : "All product categories";
+                    }
+                }
+
+                if (opts.scroll && (matchedTab || document.getElementById(panelTarget))) {
                     document
                         .querySelector(".pi-layout")
                         .scrollIntoView({ behavior: "smooth", block: "start" });
                 }
-                return !!matchedTab;
+                return !!(matchedTab || document.getElementById(panelTarget));
             }
 
             function findTargetForHash(rawHash) {
@@ -4296,9 +4316,10 @@
                     .trim()
                     .toLowerCase();
                 if (!hash) return null;
-                // direct match on panel id, e.g. #ind-oilgas
                 if (document.getElementById(hash)) return hash;
-                // alias match via data-hash="oil,oilgas,..."
+                if (document.querySelector('#prod-all .pi-prod-group[data-category="' + hash + '"]')) {
+                    return hash;
+                }
                 for (var i = 0; i < tabs.length; i++) {
                     var aliases = (
                         tabs[i].getAttribute("data-hash") || ""
@@ -4346,12 +4367,8 @@
                 });
             });
 
-            // on initial load: honour an incoming hash (e.g. arriving from
-            // Home via https://pearlcon.com/our-products/#oil), otherwise
-            // keep "All Product Categories" active by default
-            syncFromHash(true);
+            syncFromHash(false);
 
-            // if the hash changes while already on this page
             window.addEventListener("hashchange", function () {
                 syncFromHash(true);
             });

@@ -2,7 +2,9 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Blog;
 use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Facades\Schema;
 
 class SitemapController extends Controller
 {
@@ -22,6 +24,7 @@ class SitemapController extends Controller
      */
     protected array $excludedUris = [
         'pearlcon-admin-secure/run-migrations',
+        'pearlcon-admin-secure/setup-blogs-table',
     ];
 
     /**
@@ -29,10 +32,13 @@ class SitemapController extends Controller
      */
     protected array $routeMeta = [
         '/' => ['priority' => '1.0', 'changefreq' => 'weekly'],
+        '/project-procurement' => ['priority' => '0.9', 'changefreq' => 'weekly'],
         '/our-products' => ['priority' => '0.8', 'changefreq' => 'weekly'],
+        '/about' => ['priority' => '0.8', 'changefreq' => 'monthly'],
+        '/process' => ['priority' => '0.8', 'changefreq' => 'monthly'],
         '/brands' => ['priority' => '0.8', 'changefreq' => 'monthly'],
         '/clients' => ['priority' => '0.8', 'changefreq' => 'monthly'],
-        '/project-procurement' => ['priority' => '0.9', 'changefreq' => 'weekly'],
+        '/blogs' => ['priority' => '0.8', 'changefreq' => 'weekly'],
         '/contact' => ['priority' => '0.7', 'changefreq' => 'monthly'],
         '/registration-request' => ['priority' => '0.8', 'changefreq' => 'monthly'],
     ];
@@ -46,7 +52,7 @@ class SitemapController extends Controller
 
         return response($xmlContent, 200, [
             'Content-Type' => 'text/xml; charset=UTF-8',
-            'X-Robots-Tag' => 'noindex', // Sitemap itself doesn't need indexing
+            'X-Robots-Tag' => 'noindex',
         ]);
     }
 
@@ -63,13 +69,7 @@ class SitemapController extends Controller
         foreach ($registeredRoutes as $route) {
             $uri = $route->uri();
 
-            // Skip sitemap route itself
-            if ($uri === 'sitemap.xml') {
-                continue;
-            }
-
-            // Exclude parameterized routes or non-public system routes
-            if (str_contains($uri, '{')) {
+            if ($uri === 'sitemap.xml' || str_contains($uri, '{')) {
                 continue;
             }
 
@@ -81,11 +81,7 @@ class SitemapController extends Controller
                 }
             }
 
-            if (in_array($uri, $this->excludedUris, true)) {
-                $shouldExclude = true;
-            }
-
-            if ($shouldExclude) {
+            if (in_array($uri, $this->excludedUris, true) || $shouldExclude) {
                 continue;
             }
 
@@ -101,15 +97,49 @@ class SitemapController extends Controller
                 'loc' => $loc,
                 'lastmod' => date('Y-m-d'),
                 'changefreq' => $meta['changefreq'],
-                'priority' => (float)$meta['priority'],
+                'priority' => (float) $meta['priority'],
                 'priority_str' => $meta['priority'],
             ];
         }
 
-        // Sort URLs: Home first (priority 1.0), then higher priorities descending
-        uasort($urls, function ($a, $b) {
-            if ($a['loc'] === 'https://pearlcon.com/') return -1;
-            if ($b['loc'] === 'https://pearlcon.com/') return 1;
+        // Include all 9 dedicated industry pages
+        foreach (array_keys(IndustryController::getIndustries()) as $industrySlug) {
+            $loc = $baseUrl . '/industries/' . $industrySlug;
+            $urls[$loc] = [
+                'loc' => $loc,
+                'lastmod' => date('Y-m-d'),
+                'changefreq' => 'monthly',
+                'priority' => 0.8,
+                'priority_str' => '0.8',
+            ];
+        }
+
+        // Include active published blogs if blogs table exists
+        try {
+            if (Schema::hasTable('blogs')) {
+                $blogs = Blog::published()->orderByDesc('publish_date')->get(['slug', 'updated_at', 'publish_date']);
+                foreach ($blogs as $blog) {
+                    $loc = $baseUrl . '/blogs/' . $blog->slug;
+                    $lastmod = $blog->updated_at
+                        ? $blog->updated_at->toDateString()
+                        : ($blog->publish_date ? $blog->publish_date->toDateString() : date('Y-m-d'));
+
+                    $urls[$loc] = [
+                        'loc' => $loc,
+                        'lastmod' => $lastmod,
+                        'changefreq' => 'monthly',
+                        'priority' => 0.7,
+                        'priority_str' => '0.7',
+                    ];
+                }
+            }
+        } catch (\Throwable $e) {
+            // Skip DB blog URLs gracefully if DB is unreachable during CLI build
+        }
+
+        uasort($urls, function ($a, $b) use ($baseUrl) {
+            if ($a['loc'] === $baseUrl . '/') return -1;
+            if ($b['loc'] === $baseUrl . '/') return 1;
             return $b['priority'] <=> $a['priority'];
         });
 

@@ -48,9 +48,21 @@ class TrackPageVisits
     {
         $path = trim($path, '/');
 
+        if (str_starts_with($path, 'industries/')) {
+            return 'Industry: ' . ucwords(str_replace('-', ' ', substr($path, strlen('industries/'))));
+        }
+
+        if (str_starts_with($path, 'blogs/')) {
+            return 'Blog: ' . substr($path, strlen('blogs/'));
+        }
+
         return match ($path) {
             '' => 'Home',
             'our-products' => 'Products (Our Products)',
+            'project-procurement' => 'Project Procurement',
+            'about' => 'About Us',
+            'process' => 'Process',
+            'blogs' => 'Blogs',
             'contact' => 'Contact',
             'brands' => 'Brands',
             'clients' => 'Clients',

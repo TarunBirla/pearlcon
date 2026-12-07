@@ -486,7 +486,7 @@ li.has-mega.open .mega-panel {
                     <li><a href="/#why">Solutions</a></li>
                     <li><a href="/project-procurement">Project Procurement</a></li>
                     <li><a href="/our-products">Products</a></li>
-                    <li><a href="/#process">Process</a></li>
+                    <li><a href="/process">Process</a></li>
                     <li><a href="/brands">Brands</a></li>
                     <li><a href="/clients">Clients</a></li>
                     <li class="has-mega">
@@ -497,9 +497,10 @@ li.has-mega.open .mega-panel {
                             </svg>
                         </button>
                         <div class="mega-panel mega-panel-simple">
-                            <a href="/#about">About Us</a>
+                            <a href="/about">About Us</a>
                             <a href="/#global">Global Network</a>
                             <a href="/clients">Our Clients</a>
+                            <a href="/blogs">Blogs</a>
                             <a href="/contact">Contact</a>
                         </div>
                     </li>
@@ -534,10 +535,11 @@ li.has-mega.open .mega-panel {
     <a href="/#why" class="mm-nav-link">Solutions</a>
     <a href="/project-procurement" class="mm-nav-link">Project Procurement</a>
     <a href="/our-products" class="mm-nav-link">Products</a>
-    <a href="/#process" class="mm-nav-link">Process</a>
+    <a href="/process" class="mm-nav-link">Process</a>
     <a href="/brands" class="mm-nav-link">Brands</a>
     <a href="/clients" class="mm-nav-link">Clients</a>
-    <a href="/#about" class="mm-nav-link">About Us</a>
+    <a href="/about" class="mm-nav-link">About Us</a>
+    <a href="/blogs" class="mm-nav-link">Blogs</a>
     <a href="/#global" class="mm-nav-link">Global Network</a>
     <a href="/contact" class="mm-nav-link">Contact</a>
     <a href="/registration-request" class="btn btn-primary mm-cta">Request a Quote</a>

@@ -4076,85 +4076,85 @@
             </div>
             
             <div class="ind-grid r-stagger tilt-group">
-                <div class="ind-card tilt">
+                <a href="/industries/oil-gas-petrochemicals" class="ind-card tilt">
                     <div class="img-wrap">
                         <img src="{{ asset('assets/category/OilGasPetro.jpg') }}" alt="Oil, Gas & Petrochemicals"
                             loading="lazy" />
                     </div>
                     <h3>Oil, Gas &amp; Petrochemicals</h3>
                     <p>Spare parts &amp; OEM supply and sourcing for upstream, midstream and downstream operators.</p>
-                </div>
+                </a>
 
-                <div class="ind-card tilt">
+                <a href="/industries/mining-drilling" class="ind-card tilt">
                     <div class="img-wrap">
                         <img src="{{ asset('assets/category/miningand-drilling.jpg') }}" alt="Mining & Drilling"
                             loading="lazy" />
                     </div>
                     <h3>Mining &amp; Drilling</h3>
                     <p>Rotating equipment and drilling consumables for demanding site conditions.</p>
-                </div>
+                </a>
 
-                <div class="ind-card tilt">
+                <a href="/industries/industrial-process-plants" class="ind-card tilt">
                     <div class="img-wrap">
                         <img src="{{ asset('assets/category/cement.jpg') }}" alt="Industrial & Process Plants"
                             loading="lazy" />
                     </div>
                     <h3>Industrial &amp; Process Plants</h3>
                     <p>Tailored materials sourced to client drawings, samples and specification.</p>
-                </div>
+                </a>
 
-                <div class="ind-card tilt">
+                <a href="/industries/railways" class="ind-card tilt">
                     <div class="img-wrap">
                         <img src="{{ asset('assets/category/images (2).jpg') }}" alt="Railways" loading="lazy" />
                     </div>
                     <h3>Railways</h3>
                     <p>Rolling stock and infrastructure components sourced through pearlconrail.co.uk.</p>
-                </div>
+                </a>
 
-                <div class="ind-card tilt">
+                <a href="/industries/water-waste-water" class="ind-card tilt">
                     <div class="img-wrap">
                         <img src="{{ asset('assets/category/irrigation.jpg') }}" alt="Water & Waste Water"
                             loading="lazy" />
                     </div>
                     <h3>Water &amp; Waste Water</h3>
                     <p>Pumps, valves and treatment equipment for municipal and industrial plants.</p>
-                </div>
+                </a>
 
-                <div class="ind-card tilt">
+                <a href="/industries/chemicals-lubricants" class="ind-card tilt">
                     <div class="img-wrap">
                         <img src="{{ asset('assets/category/chemicals.jpg') }}" alt="Chemicals & Lubricants"
                             loading="lazy" />
                     </div>
                     <h3>Chemicals &amp; Lubricants</h3>
                     <p>Vetted vendor relationships across specialty and bulk chemical supply.</p>
-                </div>
+                </a>
 
-                <div class="ind-card tilt">
+                <a href="/industries/manufacturing-plants" class="ind-card tilt">
                     <div class="img-wrap">
                         <img src="{{ asset('assets/category/download.jpg') }}" alt="Manufacturing Plants"
                             loading="lazy" />
                     </div>
                     <h3>Manufacturing Plants</h3>
                     <p>Consumables and capital equipment for continuous production lines.</p>
-                </div>
+                </a>
 
-                <div class="ind-card tilt">
+                <a href="/industries/lab-medical-equipment" class="ind-card tilt">
                     <div class="img-wrap">
                         <img src="{{ asset('assets/category/medical.jpg') }}" alt="Lab & Medical Equipment"
                             loading="lazy" />
                     </div>
                     <h3>Lab &amp; Medical Equipment</h3>
                     <p>Instrumentation and controlled sourcing for UK medical device supply.</p>
-                </div>
+                </a>
 
-                <div class="ind-card tilt">
+                <a href="/industries/low-cost-country-sourcing" class="ind-card tilt">
                     <div class="img-wrap">
                         <img src="{{ asset('assets/category/handshake.jpg') }}"
                             alt="Low Cost Country supply and sourcing" loading="lazy" />
                     </div>
                     <h3>Low Cost Country supply and sourcing</h3>
                     <p>Bridging Asia Pacific and Indian manufacturing capacity into global supply.</p>
-                </div>
+                </a>
             </div>
         </div>
     </section>

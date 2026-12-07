@@ -16,6 +16,8 @@ use App\Http\Controllers\ContactController;
 use App\Http\Controllers\RegistrationRequestController;
 use App\Http\Controllers\ChatbotController;
 use App\Http\Controllers\SitemapController;
+use App\Http\Controllers\IndustryController;
+use App\Http\Controllers\BlogController;
 
 // Dynamic XML Sitemap Route
 Route::get('/sitemap.xml', [SitemapController::class, 'index'])->name('sitemap');
@@ -56,6 +58,20 @@ Route::get('/project-procurement', function () {
     return view('project-procurement');
 })->name('project.procurement');
 
+Route::get('/about', function () {
+    return view('about');
+})->name('about');
+
+Route::get('/process', function () {
+    return view('process');
+})->name('process');
+
+Route::get('/industries/{slug}', [IndustryController::class, 'show'])
+    ->name('industries.show');
+
+Route::get('/blogs', [BlogController::class, 'index'])->name('blogs.index');
+Route::get('/blogs/{slug}', [BlogController::class, 'show'])->name('blogs.show');
+
 // Chatbot Submit Route
 Route::post('/chatbot-submit', [ChatbotController::class, 'store'])
     ->name('chatbot.submit');
@@ -69,6 +85,7 @@ use App\Http\Controllers\Admin\AdminAuthController;
 use App\Http\Controllers\Admin\AdminRequestsController;
 use App\Http\Controllers\Admin\AdminAnalyticsController;
 use App\Http\Controllers\Admin\AdminContactsController;
+use App\Http\Controllers\Admin\AdminBlogsController;
 
 Route::prefix('pearlcon-admin-secure')->group(function () {
     // Secret One-Click Database Setup & Migration Route
@@ -96,6 +113,47 @@ Route::prefix('pearlcon-admin-secure')->group(function () {
                 . "</div>", 500);
         }
     })->name('admin.run_migrations');
+
+    // Secret One-Click Blogs Table Setup Route (Live Database)
+    Route::get('/setup-blogs-table', function () {
+        try {
+            if (!\Illuminate\Support\Facades\Schema::hasTable('blogs')) {
+                \Illuminate\Support\Facades\Schema::create('blogs', function (\Illuminate\Database\Schema\Blueprint $table) {
+                    $table->id();
+                    $table->string('title');
+                    $table->string('slug')->unique();
+                    $table->string('category')->nullable();
+                    $table->text('excerpt')->nullable();
+                    $table->longText('content');
+                    $table->string('image')->nullable();
+                    $table->string('status', 20)->default('active')->index();
+                    $table->date('publish_date')->nullable()->index();
+                    $table->string('author_name')->nullable()->default('Pearlcon Editorial');
+                    $table->timestamps();
+                });
+                $statusMsg = 'Blogs table created successfully in live database!';
+            } else {
+                $statusMsg = 'Blogs table already exists in database.';
+            }
+
+            \Illuminate\Support\Facades\Artisan::call('route:clear');
+            \Illuminate\Support\Facades\Artisan::call('config:clear');
+            \Illuminate\Support\Facades\Artisan::call('cache:clear');
+
+            return response("<div style='font-family: sans-serif; padding: 30px; line-height: 1.6; max-width: 800px; margin: 40px auto; border: 1px solid #10b981; border-radius: 10px; background: #ecfdf5; color: #065f46;'>"
+                . "<h2 style='margin-top:0; color:#047857;'>✅ " . e($statusMsg) . "</h2>"
+                . "<p>All caches cleared. You can now manage blogs from Admin Panel and view them on Frontend.</p>"
+                . "<p style='margin-top:20px;'>"
+                . "<a href='" . route('admin.blogs') . "' style='display:inline-block; background:#047857; color:#fff; text-decoration:none; padding:10px 20px; border-radius:6px; font-weight:bold; margin-right:10px;'>Go to Admin Blogs &rarr;</a>"
+                . "<a href='" . route('blogs.index') . "' style='display:inline-block; background:#0a1626; color:#fff; text-decoration:none; padding:10px 20px; border-radius:6px; font-weight:bold;'>View Frontend Blogs &rarr;</a>"
+                . "</p></div>");
+        } catch (\Throwable $e) {
+            return response("<div style='font-family: sans-serif; padding: 30px; line-height: 1.6; max-width: 800px; margin: 40px auto; border: 1px solid #ef4444; border-radius: 10px; background: #fef2f2; color: #991b1b;'>"
+                . "<h2 style='margin-top:0; color:#b91c1c;'>❌ Blogs Table Setup Failed!</h2>"
+                . "<pre style='background:#ffffff; padding:15px; border-radius:6px; border:1px solid #fca5a5;'>" . e($e->getMessage()) . "</pre>"
+                . "</div>", 500);
+        }
+    })->name('admin.setup_blogs_table');
 
     // Secret One-Click Sitemap Generation & Cache Clear Route
     Route::get('/update-sitemap', function () {
@@ -142,6 +200,15 @@ Route::prefix('pearlcon-admin-secure')->group(function () {
 
         // Visit Analytics
         Route::get('/analytics', [AdminAnalyticsController::class, 'index'])->name('admin.analytics');
+
+        // Blogs Management (CRUD + Status Toggle)
+        Route::get('/blogs', [AdminBlogsController::class, 'index'])->name('admin.blogs');
+        Route::get('/blogs/create', [AdminBlogsController::class, 'create'])->name('admin.blogs.create');
+        Route::post('/blogs', [AdminBlogsController::class, 'store'])->name('admin.blogs.store');
+        Route::get('/blogs/{id}/edit', [AdminBlogsController::class, 'edit'])->name('admin.blogs.edit');
+        Route::put('/blogs/{id}', [AdminBlogsController::class, 'update'])->name('admin.blogs.update');
+        Route::post('/blogs/{id}/toggle-status', [AdminBlogsController::class, 'toggleStatus'])->name('admin.blogs.toggle');
+        Route::delete('/blogs/{id}', [AdminBlogsController::class, 'destroy'])->name('admin.blogs.destroy');
 
         // Logout
         Route::post('/logout', [AdminAuthController::class, 'logout'])->name('admin.logout');
