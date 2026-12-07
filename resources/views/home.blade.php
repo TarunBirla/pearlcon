@@ -4246,13 +4246,24 @@
                     </div>
                 </div>
             </div>
-            <div style="text-align: center; margin-top: 40px;">
-                <a href="/project-procurement" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
-                    Explore Project Procurement &amp; Supply Chain Solutions
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 16px; height: 16px;">
-                        <path d="M5 12h14M13 6l6 6-6 6" />
-                    </svg>
-                </a>
+            <div style="margin-top: 48px; background: linear-gradient(135deg, var(--ink) 0%, var(--steel) 100%); border: 1px solid rgba(233, 132, 35, 0.35); border-radius: 18px; padding: 44px 40px; display: flex; align-items: center; justify-content: space-between; gap: 28px; flex-wrap: wrap; box-shadow: 0 20px 44px -18px rgba(10, 22, 38, 0.35);">
+                <div style="max-width: 650px;">
+                    <div class="eyebrow" style="color: var(--amber-2); margin-bottom: 10px; font-size: 13px;">End-to-End Project Support</div>
+                    <h3 style="color: #ffffff; font-size: clamp(22px, 2.8vw, 30px); line-height: 1.25; margin-bottom: 10px;">
+                        Project Procurement &amp; Supply Chain Solutions
+                    </h3>
+                    <p style="color: #dce4ee; font-size: 15.5px; line-height: 1.65;">
+                        Upstream oil &amp; gas, EPC project packages, engineered equipment sourcing, expediting and global logistics — managed under one purchase order and one point of contact.
+                    </p>
+                </div>
+                <div style="flex-shrink: 0;">
+                    <a href="/project-procurement" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 10px; padding: 18px 34px; font-size: 16px; font-weight: 700;">
+                        Explore Project Procurement &amp; Supply Chain Solutions
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width: 19px; height: 19px;">
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg>
+                    </a>
+                </div>
             </div>
         </div>
     </section>

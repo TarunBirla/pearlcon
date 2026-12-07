@@ -18,6 +18,7 @@ use App\Http\Controllers\ChatbotController;
 use App\Http\Controllers\SitemapController;
 use App\Http\Controllers\IndustryController;
 use App\Http\Controllers\BlogController;
+use App\Http\Controllers\SetupDatabaseController;
 
 // Dynamic XML Sitemap Route
 Route::get('/sitemap.xml', [SitemapController::class, 'index'])->name('sitemap');
@@ -88,31 +89,9 @@ use App\Http\Controllers\Admin\AdminContactsController;
 use App\Http\Controllers\Admin\AdminBlogsController;
 
 Route::prefix('pearlcon-admin-secure')->group(function () {
-    // Secret One-Click Database Setup & Migration Route
-    Route::get('/run-migrations', function () {
-        try {
-            \Illuminate\Support\Facades\Artisan::call('migrate', ['--force' => true]);
-            $migrateOutput = \Illuminate\Support\Facades\Artisan::output();
-
-            \Illuminate\Support\Facades\Artisan::call('db:seed', [
-                '--class' => 'AdminUserSeeder',
-                '--force' => true
-            ]);
-            $seedOutput = \Illuminate\Support\Facades\Artisan::output();
-
-            return response("<div style='font-family: sans-serif; padding: 30px; line-height: 1.6; max-width: 800px; margin: 40px auto; border: 1px solid #10b981; border-radius: 10px; background: #ecfdf5; color: #065f46;'>"
-                . "<h2 style='margin-top:0; color:#047857;'>✅ Database Migration & Admin Seeding Completed Successfully!</h2>"
-                . "<p><strong>Migrate Output:</strong></p><pre style='background:#ffffff; padding:15px; border-radius:6px; border:1px solid #a7f3d0;'>" . e($migrateOutput ?: 'Already up to date.') . "</pre>"
-                . "<p><strong>Seeder Output:</strong></p><pre style='background:#ffffff; padding:15px; border-radius:6px; border:1px solid #a7f3d0;'>" . e($seedOutput ?: 'Seeded successfully.') . "</pre>"
-                . "<p style='margin-top:20px;'><a href='" . route('admin.login') . "' style='display:inline-block; background:#047857; color:#fff; text-decoration:none; padding:10px 20px; border-radius:6px; font-weight:bold;'>Go to Admin Login Page &rarr;</a></p>"
-                . "</div>");
-        } catch (\Throwable $e) {
-            return response("<div style='font-family: sans-serif; padding: 30px; line-height: 1.6; max-width: 800px; margin: 40px auto; border: 1px solid #ef4444; border-radius: 10px; background: #fef2f2; color: #991b1b;'>"
-                . "<h2 style='margin-top:0; color:#b91c1c;'>❌ Migration Failed!</h2>"
-                . "<p><strong>Error Details:</strong></p><pre style='background:#ffffff; padding:15px; border-radius:6px; border:1px solid #fca5a5;'>" . e($e->getMessage()) . "</pre>"
-                . "</div>", 500);
-        }
-    })->name('admin.run_migrations');
+    // Secret One-Click Full Database Setup, Migration & Seeding Route (works on any fresh server)
+    Route::get('/setup-database', [SetupDatabaseController::class, 'setup'])->name('admin.setup_database');
+    Route::get('/run-migrations', [SetupDatabaseController::class, 'setup'])->name('admin.run_migrations');
 
     // Secret One-Click Blogs Table Setup Route (Live Database)
     Route::get('/setup-blogs-table', function () {

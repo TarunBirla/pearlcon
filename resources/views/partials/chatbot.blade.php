@@ -44,7 +44,7 @@
             </div>
             <div class="chatbot-title-wrap">
                 <h3>Pearlcon Virtual Assistant</h3>
-                <p><span class="status-indicator"></span> Online �� Instant Reply</p>
+                <p><span class="status-indicator"></span> Online &bull; Instant Reply</p>
             </div>
             <div class="chatbot-actions">
                 <button id="chatbotResetBtn" class="chatbot-action-btn" title="Reset / Restart Chat" aria-label="Reset Chat">
@@ -649,7 +649,7 @@ document.addEventListener('DOMContentLoaded', function () {
         showTypingIndicator();
         setTimeout(() => {
             removeTypingIndicator();
-            appendBotMessage("Hello! �9�9 Welcome to Pearlcon Business Services. I'm your Virtual Sourcing Assistant.");
+            appendBotMessage("Welcome to Pearlcon Business Services. I'm your Virtual Sourcing Assistant.");
             
             setTimeout(() => {
                 showTypingIndicator();
@@ -683,7 +683,7 @@ document.addEventListener('DOMContentLoaded', function () {
             showTypingIndicator();
             setTimeout(() => {
                 removeTypingIndicator();
-                appendBotMessage(`Pleased to meet you, <strong>${escapeHtml(userData.name)}</strong>! �9�6`);
+                appendBotMessage(`Pleased to meet you, <strong>${escapeHtml(userData.name)}</strong>!`);
                 setTimeout(() => {
                     showTypingIndicator();
                     setTimeout(() => {
@@ -705,7 +705,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 showTypingIndicator();
                 setTimeout(() => {
                     removeTypingIndicator();
-                    appendBotMessage("�7�2�1�5 That doesn't look like a valid email address. Please enter a valid email address (e.g. name@domain.com):");
+                    appendBotMessage("That doesn't look like a valid email address. Please enter a valid email address (e.g. name@domain.com):");
                     input.focus();
                 }, 500);
                 return;
@@ -769,18 +769,24 @@ document.addEventListener('DOMContentLoaded', function () {
             },
             body: JSON.stringify(userData)
         })
-        .then(response => response.json())
+        .then(async response => {
+            const data = await response.json().catch(() => ({}));
+            if (!response.ok) {
+                throw new Error(data.message || 'Server error while submitting request');
+            }
+            return data;
+        })
         .then(data => {
             removeTypingIndicator();
             if (data.success) {
-                appendBotMessage(`�9�5 <strong>Thank you, ${escapeHtml(userData.name)}!</strong>`);
-                appendBotMessage("Your request has been successfully submitted and <strong>emailed to our Admin team</strong>. We will get back to you shortly!");
+                appendBotMessage(`<strong>Thank you, ${escapeHtml(userData.name)}!</strong>`);
+                appendBotMessage("Your inquiry has been successfully sent to our sales team (<strong>sales@pearlcon.com</strong>) and a confirmation email has been sent to you.");
                 appendChips([
                     { label: 'Start New Chat', action: resetChat },
                     { label: 'Close Window', action: closeChat }
                 ]);
             } else {
-                appendBotMessage("�7�2�1�5 Oops! There was an issue submitting your request. Please try again.");
+                appendBotMessage("Oops! There was an issue submitting your request. Please try again.");
                 input.disabled = false;
                 sendBtn.disabled = false;
                 currentStep = 3;
@@ -789,11 +795,10 @@ document.addEventListener('DOMContentLoaded', function () {
         .catch(err => {
             console.error(err);
             removeTypingIndicator();
-            appendBotMessage("�9�5 <strong>Thank you! Your request has been recorded and notified to our Admin team.</strong> We will contact you soon.");
-            appendChips([
-                { label: 'Start New Chat', action: resetChat },
-                { label: 'Close Window', action: closeChat }
-            ]);
+            appendBotMessage("We could not send your request right now. Please try again or email us directly at <strong>sales@pearlcon.com</strong>.");
+            input.disabled = false;
+            sendBtn.disabled = false;
+            currentStep = 3;
         });
     }
 

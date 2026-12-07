@@ -29,8 +29,8 @@ class ChatbotController extends Controller
             'status'              => 'pending',
         ]);
 
-        // Send Email Notification to Admin
-        $adminEmail = config('mail.admin_address', env('ADMIN_EMAIL', 'sales@pearlcon.com'));
+        // Send Email Notification to Admin (sales@pearlcon.com)
+        $adminEmail = config('mail.admin_address') ?: 'sales@pearlcon.com';
         try {
             Mail::to($adminEmail)->send(new AdminChatbotNotification($chatbotRequest));
             Log::info("Chatbot Admin Email sent successfully for request ID: {$chatbotRequest->id} to {$adminEmail}");

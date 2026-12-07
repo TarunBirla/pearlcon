@@ -5,6 +5,7 @@ namespace App\Mail;
 use App\Models\ChatbotRequest;
 use Illuminate\Bus\Queueable;
 use Illuminate\Mail\Mailable;
+use Illuminate\Mail\Mailables\Address;
 use Illuminate\Mail\Mailables\Attachment;
 use Illuminate\Mail\Mailables\Content;
 use Illuminate\Mail\Mailables\Envelope;
@@ -31,6 +32,9 @@ class AdminChatbotNotification extends Mailable
     {
         return new Envelope(
             subject: 'New Virtual Chat Request from ' . $this->chatbotRequest->name,
+            replyTo: [
+                new Address($this->chatbotRequest->email, $this->chatbotRequest->name),
+            ],
         );
     }
 

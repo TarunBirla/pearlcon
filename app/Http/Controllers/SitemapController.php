@@ -25,6 +25,7 @@ class SitemapController extends Controller
     protected array $excludedUris = [
         'pearlcon-admin-secure/run-migrations',
         'pearlcon-admin-secure/setup-blogs-table',
+        'pearlcon-admin-secure/setup-database',
     ];
 
     /**

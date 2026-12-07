@@ -23,7 +23,7 @@ class ContactController extends Controller
 
         $contactMessage = ContactMessage::create($validated);
 
-        $adminEmail = config('mail.admin_address', env('ADMIN_EMAIL', 'sales@pearlcon.com'));
+        $adminEmail = config('mail.admin_address') ?: 'sales@pearlcon.com';
 
         // Send Email Notification to Admin
         try {
