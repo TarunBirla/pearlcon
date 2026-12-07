@@ -458,6 +458,9 @@ li.has-mega.open .mega-panel {
         <div class="wrap topbar-inner">
             <span class="topbar-tag">Supplying Industrial &amp; Process Equipment Worldwide</span>
             <div class="topbar-links">
+                <a href="https://pearlconrail.com" target="_blank" rel="noopener" class="rail-link-highlight">
+                            https://pearlconrail.com
+                        </a>
                 <a href="tel:+441234440530">+44 1234 440530</a>
                 <a href="mailto:sales@pearlcon.com">sales@pearlcon.com</a>
                 <span class="locale">
