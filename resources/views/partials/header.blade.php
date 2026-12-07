@@ -498,8 +498,6 @@ li.has-mega.open .mega-panel {
                         </button>
                         <div class="mega-panel mega-panel-simple">
                             <a href="/about">About Us</a>
-                            <a href="/#global">Global Network</a>
-                            <a href="/clients">Our Clients</a>
                             <a href="/blogs">Blogs</a>
                             <a href="/contact">Contact</a>
                         </div>
@@ -540,7 +538,6 @@ li.has-mega.open .mega-panel {
     <a href="/clients" class="mm-nav-link">Clients</a>
     <a href="/about" class="mm-nav-link">About Us</a>
     <a href="/blogs" class="mm-nav-link">Blogs</a>
-    <a href="/#global" class="mm-nav-link">Global Network</a>
     <a href="/contact" class="mm-nav-link">Contact</a>
     <a href="/registration-request" class="btn btn-primary mm-cta">Request a Quote</a>
 </div>
