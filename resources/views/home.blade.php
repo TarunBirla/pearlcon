@@ -3077,11 +3077,11 @@
                     </div>
                     <h1>
                         <span class="word"><span class="word-inner" style="animation-delay: 0.05s">Global</span></span>
-                        <span class="word"><span class="word-inner" style="animation-delay: 0.12s">Supply</span></span>
+                        <span class="word"><span class="word-inner" style="animation-delay: 0.12s">Industrial Supply</span></span>
                         <span class="word"><span class="word-inner" style="animation-delay: 0.19s">&amp;</span></span>
                         <span class="word"><span class="word-inner"
-                                style="animation-delay: 0.26s">Project  Procurement</span></span>
-                        <span class="word"><span class="word-inner"
+                                style="animation-delay: 0.26s">Procurement Partner</span></span>
+                        <!-- <span class="word"><span class="word-inner"
                                 style="animation-delay: 0.33s">Partner</span></span><br />
                         <span class="word"><span class="word-inner"
                                 style="animation-delay: 0.42s"><em>|</em></span></span>
@@ -3101,7 +3101,7 @@
                         <span class="word"><span class="word-inner"
                                 style="animation-delay: 1.04s">Technical</span></span>
                         <span class="word"><span class="word-inner"
-                                style="animation-delay: 1.1s">Solutions</span></span>
+                                style="animation-delay: 1.1s">Solutions</span></span> -->
                     </h1>
                     <p class="lead">
                         We source and deliver critical spare parts, industrial equipment, project requirements and engineered solutions for the Oil & Gas, Petrochemical, Process Plant, Engineering and Railway industries worldwide. With a vetted network of 5,000+ manufacturers and suppliers across the UK, US, Europe, China, Japan and Asia, we provide a single, reliable sourcing partner for complex procurement requirements
