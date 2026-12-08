@@ -2386,6 +2386,7 @@
             margin-bottom: 8px;
         }
 
+        .hvs-overlay h2,
         .hvs-overlay h4 {
             font-family: "Space Grotesk";
             font-size: 18px;
@@ -2847,6 +2848,7 @@
                 height: 380px;
             }
 
+            .hvs-overlay h2,
             .hvs-overlay h4 {
                 font-size: 16px;
             }
@@ -2890,6 +2892,7 @@
                 padding: 20px 16px 18px;
             }
 
+            .hvs-overlay h2,
             .hvs-overlay h4 {
                 font-size: 15px;
             }
@@ -3251,7 +3254,7 @@
                                     </div>
                                     <div class="hvs-overlay">
                                         <span class="hvs-tag">Logistics</span>
-                                        <h3>On-Time Delivery</h3>
+                                        <h2>On-Time Delivery</h2>
                                         <p>1:55 · Shipping & tracking</p>
                                     </div>
                                 </div>

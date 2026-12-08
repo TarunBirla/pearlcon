@@ -9,6 +9,19 @@
     RewriteCond %{HTTP:Authorization} .
     RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
 
+    # Force canonical HTTPS non-www domain on live pearlcon.com
+    RewriteCond %{HTTP_HOST} ^www\.pearlcon\.com$ [NC]
+    RewriteRule ^ https://pearlcon.com%{REQUEST_URI} [L,R=301]
+
+    RewriteCond %{HTTP_HOST} ^pearlcon\.com$ [NC]
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !^https$ [NC]
+    RewriteRule ^ https://pearlcon.com%{REQUEST_URI} [L,R=301]
+
+    # Redirect direct /index.php requests to canonical clean path
+    RewriteCond %{THE_REQUEST} \s/+index\.php(?:/([^\s?]*))?[?\s] [NC]
+    RewriteRule ^ /%1 [L,R=301]
+
     # Redirect Trailing Slashes If Not A Folder...
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteCond %{REQUEST_URI} (.+)/$

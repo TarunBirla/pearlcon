@@ -14,6 +14,15 @@
     <link rel="canonical" href="https://pearlcon.com/our-products" />
 <meta property="og:title" content="Industrial Products &amp; Spare Parts — Pearlcon" />
 <meta property="og:url" content="https://pearlcon.com/our-products" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Pearlcon Business Services" />
+    <meta property="og:description" content="Explore valves, pumps, seals, heat exchangers, HVAC, instrumentation and electrical spare parts supplied globally by Pearlcon." />
+    <meta property="og:image" content="https://pearlcon.com/assets/img/logo.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Industrial Products &amp; Spare Parts — Pearlcon" />
+    <meta name="twitter:description" content="Explore valves, pumps, seals, heat exchangers, HVAC, instrumentation and electrical spare parts supplied globally by Pearlcon." />
+    <meta name="twitter:image" content="https://pearlcon.com/assets/img/logo.jpeg" />
+    <link rel="icon" type="image/jpeg" href="{{ asset('assets/img/logo.jpeg') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" media="print" onload="this.media='all'" />
@@ -3745,7 +3754,7 @@
                                 </div>
                                 <div class="sourcing-image"> <img
                                         src="{{ asset('assets/category/Aerospace-Aviation.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
+                                        alt="Aerospace and aviation sector sourcing" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">
@@ -3814,7 +3823,7 @@
                                     </p>
                                 </div>
                                 <div class="sourcing-image"> <img src="{{ asset('assets/category/chemicals.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
+                                        alt="Chemicals and lubricants sourcing" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">
@@ -3882,7 +3891,7 @@
                                     </p>
                                 </div>
                                 <div class="sourcing-image"> <img src="{{ asset('assets/category/security.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
+                                        alt="Security and counter terrorism equipment sourcing" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">
@@ -3948,7 +3957,7 @@
                                     </p>
                                 </div>
                                 <div class="sourcing-image"> <img src="{{ asset('assets/category/cement.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
+                                        alt="Industrial and process plant equipment sourcing" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">
@@ -4012,7 +4021,7 @@
                                 </div>
                                 <div class="sourcing-image"> <img
                                         src="{{ asset('assets/category/miningand-drilling.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
+                                        alt="Mining and drilling equipment sourcing" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">
@@ -4074,7 +4083,7 @@
                                     </p>
                                 </div>
                                 <div class="sourcing-image"> <img src="{{ asset('assets/category/irrigation.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
+                                        alt="Water and irrigation systems sourcing" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">
@@ -4138,7 +4147,7 @@
                                     </p>
                                 </div>
                                 <div class="sourcing-image"> <img src="{{ asset('assets/category/handshake.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
+                                        alt="Low cost country sourcing partnership" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">
@@ -4201,7 +4210,7 @@
                                     </p>
                                 </div>
                                 <div class="sourcing-image"> <img src="{{ asset('assets/category/medical.jpg') }}"
-                                        alt="Oil, gas and petrochemical industry" width="740" height="440"> </div>
+                                        alt="Laboratory and medical equipment sourcing" width="740" height="440"> </div>
                             </div>
                         </section>
                         <div class="pi-why">

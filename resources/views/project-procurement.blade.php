@@ -18,6 +18,11 @@
     <meta property="og:url" content="https://pearlcon.com/project-procurement" />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="https://pearlcon.com/assets/img/logo.jpeg" />
+    <meta property="og:site_name" content="Pearlcon Business Services" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Project Procurement &amp; Supply Chain — Pearlcon" />
+    <meta name="twitter:description" content="End-to-end project procurement, engineered equipment and global sourcing for upstream oil &amp; gas, EPC and industrial projects." />
+    <meta name="twitter:image" content="https://pearlcon.com/assets/img/logo.jpeg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" media="print" onload="this.media='all'" />

@@ -5,8 +5,8 @@
     <meta charset="UTF-8" />
     <meta name="csrf-token" content="{{ csrf_token() }}" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{{ \Illuminate\Support\Str::limit($blog->title, 44) }} — Pearlcon</title>
-    <meta name="description" content="{{ \Illuminate\Support\Str::limit($blog->excerpt ?: strip_tags($blog->content), 140) }}" />
+    <title>{{ \Illuminate\Support\Str::limit($blog->title, 42) }} — Pearlcon</title>
+    <meta name="description" content="{{ \Illuminate\Support\Str::limit(trim(preg_replace('/\s+/', ' ', $blog->excerpt ?: strip_tags($blog->content))), 140) }}" />
     <meta name="keywords" content="industrial sourcing, procurement services, oil and gas suppliers, MRO spare parts, UK procurement company, {{ $blog->category ?? 'industrial supply chain' }}" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://pearlcon.com/blogs/{{ $blog->slug }}" />
@@ -16,6 +16,11 @@
     <meta property="og:url" content="https://pearlcon.com/blogs/{{ $blog->slug }}" />
     <meta property="og:type" content="article" />
     <meta property="og:image" content="{{ $blog->image ? asset($blog->image) : asset('assets/img/logo.jpeg') }}" />
+    <meta property="og:site_name" content="Pearlcon Business Services" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{ \Illuminate\Support\Str::limit($blog->title, 42) }} — Pearlcon" />
+    <meta name="twitter:description" content="{{ \Illuminate\Support\Str::limit(trim(preg_replace('/\s+/', ' ', $blog->excerpt ?: strip_tags($blog->content))), 140) }}" />
+    <meta name="twitter:image" content="{{ $blog->image ? asset($blog->image) : asset('assets/img/logo.jpeg') }}" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" media="print" onload="this.media='all'" />
@@ -248,11 +253,11 @@
     {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
-      "headline": "{{ addslashes($blog->title) }}",
+      "headline": @json($blog->title),
       "datePublished": "{{ $blog->publish_date ? $blog->publish_date->toDateString() : $blog->created_at->toDateString() }}",
       "author": {
         "@type": "Organization",
-        "name": "{{ addslashes($blog->author_name ?? 'Pearlcon Business Services Ltd') }}"
+        "name": @json($blog->author_name ?? 'Pearlcon Business Services Ltd')
       },
       "publisher": {
         "@type": "Organization",

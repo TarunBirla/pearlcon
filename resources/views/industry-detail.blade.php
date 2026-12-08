@@ -16,6 +16,11 @@
     <meta property="og:url" content="https://pearlcon.com/industries/{{ $industry['slug'] }}" />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="{{ asset($industry['image']) }}" />
+    <meta property="og:site_name" content="Pearlcon Business Services" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{ $industry['meta_title'] }}" />
+    <meta name="twitter:description" content="{{ $industry['meta_description'] }}" />
+    <meta name="twitter:image" content="{{ asset($industry['image']) }}" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" media="print" onload="this.media='all'" />
@@ -453,8 +458,8 @@
           "@type": "WebPage",
           "@id": "https://pearlcon.com/industries/{{ $industry['slug'] }}#webpage",
           "url": "https://pearlcon.com/industries/{{ $industry['slug'] }}",
-          "name": "{{ $industry['meta_title'] }}",
-          "description": "{{ $industry['meta_description'] }}"
+          "name": @json($industry['meta_title']),
+          "description": @json($industry['meta_description'])
         }
       ]
     }
